@@ -1,0 +1,344 @@
+College,Scope,CRN,Subject,Course_Title,Type,Section,Room,Building,Room_Cap,CRN_Cap,Registered,Overflow_Students_Above_RmCap,Fill_Rate_Pct,Days,Begin_Time,End_Time
+Nursing,Core Matched,3895,PHARM201,Applied Pharmacology,LEC,1,MC 457 TH MC,MC,400,800,766,366,191.5,SUN,1700,1859
+Medicine,Core Matched,2040,HIM201,Haemopoietic System & Immunity,LEC,1,MC 260 TH MC,MC,400,750,710,310,177.5,SUN,1100,1150
+Medicine,Core Matched,2040,HIM201,Haemopoietic System & Immunity,LEC,1,MC 260 TH MC,MC,400,750,710,310,177.5,WE,1400,1450
+Medicine,Core Matched,2040,HIM201,Haemopoietic System & Immunity,LEC,1,MC 260 TH MC,MC,400,750,710,310,177.5,TU,1200,1250
+Medicine,Core Matched,2040,HIM201,Haemopoietic System & Immunity,LEC,1,MC 260 TH MC,MC,400,750,710,310,177.5,TU,1600,1650
+Medicine,Core Matched,2040,HIM201,Haemopoietic System & Immunity,LEC,1,MC 260 TH MC,MC,400,750,710,310,177.5,SUN,1400,1450
+Medicine,Core Matched,2039,CVS201,Cardiovascular System,LEC,1,MC 260 TH MC,MC,400,700,698,298,174.5,WE,1100,1350
+Medicine,Core Matched,2039,CVS201,Cardiovascular System,LEC,1,MC 260 TH MC,MC,400,700,698,298,174.5,TU,1100,1150
+Medicine,Core Matched,2039,CVS201,Cardiovascular System,LEC,1,MC 260 TH MC,MC,400,700,698,298,174.5,SUN,1600,1650
+Medicine,Core Matched,2039,CVS201,Cardiovascular System,LEC,1,MC 260 TH MC,MC,400,700,698,298,174.5,WE,1500,1550
+Medicine,Core Matched,2042,MET201,Metabolism I,LEC,1,MC 260 TH MC,MC,400,700,685,285,171.2,TU,1400,1550
+Medicine,Core Matched,2071,CNS301-2,"head and neck,nervous system",LEC,1,SS 117 TH SS,SS,500,800,779,279,155.8,TU,1600,1650
+Medicine,Core Matched,2071,CNS301-2,"head and neck,nervous system",LEC,1,SS 218 TH SS,SS,500,800,779,279,155.8,SUN,1100,1150
+Medicine,Core Matched,2071,CNS301-2,"head and neck,nervous system",LEC,1,SS 218 TH SS,SS,500,800,779,279,155.8,SAT,1200,1650
+Medicine,Core Matched,2074,URS301,Urinary system,LEC,1,SS 218 TH SS,SS,500,800,778,278,155.6,SAT,1100,1150
+Medicine,Core Matched,2074,URS301,Urinary system,LEC,1,SS 218 TH SS,SS,500,800,778,278,155.6,SUN,1400,1450
+Medicine,Core Matched,2074,URS301,Urinary system,LEC,1,SS 117 TH SS,SS,500,800,778,278,155.6,TU,1100,1150
+Nursing,Core Matched,4396,NUR202,Health assessment,PRA,B,MC 451 R MC,MC,36,315,310,274,861.1,WE,0900,1059
+Medicine,Core Matched,2072,CNS301-1,"head and neck,nervous system",LEC,1,SS 218 TH SS,SS,500,800,773,273,154.6,SUN,1600,1650
+Medicine,Core Matched,2072,CNS301-1,"head and neck,nervous system",LEC,1,SS 117 TH SS,SS,500,800,773,273,154.6,TU,1300,1450
+Medicine,Core Matched,2073,REP301,Reproductive system and br.,LEC,1,SS 117 TH SS,SS,500,800,758,258,151.6,TU,1200,1250
+Medicine,Core Matched,2073,REP301,Reproductive system and br.,LEC,1,SS 117 TH SS,SS,500,800,758,258,151.6,TU,1500,1550
+Medicine,Core Matched,2073,REP301,Reproductive system and br.,LEC,1,SS 218 TH SS,SS,500,800,758,258,151.6,SUN,1700,1750
+Medicine,Core Matched,2073,REP301,Reproductive system and br.,LEC,1,SS 218 TH SS,SS,500,800,758,258,151.6,SUN,1200,1350
+Medicine,Core Matched,2020,MSK101-1,Musculoskeletal and Integument,LEC,1,PH 140 TH PH,PH,460,800,709,249,154.1,MON,1300,1350
+Medicine,Core Matched,2020,MSK101-1,Musculoskeletal and Integument,LEC,1,PH 140 TH PH,PH,460,800,709,249,154.1,MON,1500,1650
+Nursing,Core Matched,3846,NUR202,Health assessment,PRA,A,MC 307 R MC,MC,60,307,300,240,500.0,SAT,0900,1059
+Medicine,Core Matched,2019,FHB101,Fundamentals of human body I,LEC,1,PH 140 TH PH,PH,460,800,697,237,151.5,SAT,1500,1550
+Medicine,Core Matched,2019,FHB101,Fundamentals of human body I,LEC,1,PH 140 TH PH,PH,460,800,697,237,151.5,MON,1100,1250
+Medicine,Core Matched,2021,MSK101-2,Musculoskeletal and Integument,LEC,1,PH 140 TH PH,PH,460,800,688,228,149.6,MON,1400,1450
+Medicine,Core Matched,2021,MSK101-2,Musculoskeletal and Integument,LEC,1,PH 140 TH PH,PH,460,800,688,228,149.6,SAT,1100,1250
+Medicine,Core Matched,2051,HIM201,Haemopoietic System & Immunity,LEC,2,KC KC1,KC,110,400,336,226,305.5,SUN,1600,1650
+Medicine,Core Matched,2051,HIM201,Haemopoietic System & Immunity,LEC,2,KC KC1,KC,110,400,336,226,305.5,SUN,1200,1350
+Medicine,Core Matched,2051,HIM201,Haemopoietic System & Immunity,LEC,2,KC KC1,KC,110,400,336,226,305.5,TU,1500,1550
+Medicine,Core Matched,2051,HIM201,Haemopoietic System & Immunity,LEC,2,KC KC1,KC,110,400,336,226,305.5,WE,1200,1250
+Medicine,Core Matched,2053,MET201,Metabolism I,LEC,2,KC KC1,KC,110,400,329,219,299.1,TU,1100,1250
+Medicine,Core Matched,2052,RES201,Respiratory system,LEC,2,KC KC1,KC,110,400,326,216,296.4,TU,1300,1350
+Medicine,Core Matched,2052,RES201,Respiratory system,LEC,2,KC KC1,KC,110,400,326,216,296.4,TU,1600,1650
+Medicine,Core Matched,2052,RES201,Respiratory system,LEC,2,KC KC1,KC,110,400,326,216,296.4,SUN,1100,1150
+Medicine,Core Matched,2052,RES201,Respiratory system,LEC,2,KC KC1,KC,110,400,326,216,296.4,"SUN,WE",1400,1450
+Medicine,Core Matched,2041,RES201,Respiratory system,LEC,1,MC 260 TH MC,MC,400,700,612,212,153.0,SUN,1200,1350
+Medicine,Core Matched,2041,RES201,Respiratory system,LEC,1,MC 260 TH MC,MC,400,700,612,212,153.0,TU,1300,1350
+Medicine,Core Matched,2041,RES201,Respiratory system,LEC,1,MC 260 TH MC,MC,400,700,612,212,153.0,WE,1600,1650
+Medicine,Core Matched,2041,RES201,Respiratory system,LEC,1,MC 260 TH MC,MC,400,700,612,212,153.0,SUN,1500,1550
+Medicine,Core Matched,2050,CVS201,Cardiovascular System,LEC,2,KC KC1,KC,110,400,321,211,291.8,WE,1500,1650
+Medicine,Core Matched,2050,CVS201,Cardiovascular System,LEC,2,KC KC1,KC,110,400,321,211,291.8,WE,1300,1350
+Medicine,Core Matched,2050,CVS201,Cardiovascular System,LEC,2,KC KC1,KC,110,400,321,211,291.8,TU,1400,1450
+Medicine,Core Matched,2050,CVS201,Cardiovascular System,LEC,2,KC KC1,KC,110,400,321,211,291.8,,0900,1155
+Medicine,Core Matched,2050,CVS201,Cardiovascular System,LEC,2,KC KC1,KC,110,400,321,211,291.8,SUN,1500,1550
+Medicine,Core Matched,2050,CVS201,Cardiovascular System,LEC,2,KC KC1,KC,110,400,321,211,291.8,WE,1100,1150
+Medicine,Core Matched,2024,PSY101,Fundamentals of Human psycholo,LEC,1,PH 140 TH PH,PH,460,800,667,207,145.0,SAT,1700,1750
+Medicine,Core Matched,2075,ETH301,medical ethics II,LEC,1,SS 218 TH SS,SS,500,800,704,204,140.8,SUN,1500,1550
+Medicine,Core Matched,2023,STA101,Biostatistics,LEC,1,PH 140 TH PH,PH,460,800,649,189,141.1,SAT,1600,1650
+Physical Therapy,Core Matched,7532,BIOC111PT,Biochemistry I,LEC,1,MC 457 TH MC,MC,400,600,586,186,146.5,SAT,0900,1059
+Physical Therapy,Core Matched,7733,HIST111PT,Histology,LEC,2,MC 457 TH MC,MC,400,600,574,174,143.5,TU,0900,1059
+Medicine,Core Matched,2022,BIO101,Fundamentals of molecular bioc,LEC,1,PH 140 TH PH,PH,460,800,631,171,137.2,SAT,1300,1450
+Nursing,Core Matched,4047,PHY-101,Human physiology,LEC,2,SS 419 TH SS,SS,250,250,389,139,155.6,SUN,0900,1059
+Nursing,Core Matched,3907,HS-203,Ethics & human rights,LEC,1,SS 418 TH SS,SS,250,270,388,138,155.2,TU,1400,1559
+Nursing,Core Matched,4367,HS-103,Sociocultural variation & heal,LEC,2,SS 418 TH SS,SS,250,350,385,135,154.0,WE,1100,1259
+Medicine,Core Matched,2136,MSK101-2,Musculoskeletal and Integument,LEC,3,KC KC1,KC,110,250,224,114,203.6,MON,1600,1650
+Medicine,Core Matched,2136,MSK101-2,Musculoskeletal and Integument,LEC,3,KC KC1,KC,110,250,224,114,203.6,SAT,1300,1450
+Medicine,Core Matched,2049,LDS E,Leadership skills,LEC,1,SS 220 TH SS,SS,500,600,614,114,122.8,TU,1800,1850
+Medicine,Core Matched,2044,HMNE,Hospital management,LEC,1,SS 220 TH SS,SS,500,600,610,110,122.0,SUN,1800,1850
+Nursing,Core Matched,4244,NUR202,Health assessment,LEC,2,SS 218 TH SS,SS,500,608,610,110,122.0,TU,1300,1459
+Medicine,Core Matched,2135,MSK101-1,Musculoskeletal and Integument,LEC,3,KC KC1,KC,110,250,218,108,198.2,MON,1400,1450
+Medicine,Core Matched,2135,MSK101-1,Musculoskeletal and Integument,LEC,3,KC KC1,KC,110,250,218,108,198.2,SAT,1100,1250
+Medicine,Core Matched,2047,COSKE,Communication skills,LEC,1,MC 260 TH MC,MC,400,500,504,104,126.0,TU,1800,1850
+Nursing,Core Matched,4363,HS-103,Sociocultural variation & heal,LEC,M,MC 457 TH MC,MC,400,500,503,103,125.8,WE,0900,1059
+Medicine,Core Matched,2140,PSY101,Fundamentals of Human psycholo,LEC,3,KC KC1,KC,110,250,211,101,191.8,MON,1500,1550
+Medicine,Core Matched,2137,FHB101,Fundamentals of human body I,LEC,3,KC KC1,KC,110,250,209,99,190.0,MON,1300,1350
+Medicine,Core Matched,2137,FHB101,Fundamentals of human body I,LEC,3,KC KC1,KC,110,250,209,99,190.0,SAT,1600,1650
+Medicine,Core Matched,2137,FHB101,Fundamentals of human body I,LEC,3,KC KC1,KC,110,250,209,99,190.0,MON,1700,1750
+Nursing,Core Matched,4374,ANAT-101,Human Anatomy I,LEC,3,SS 418 TH SS,SS,250,200,347,97,138.8,WE,1300,1459
+Medicine,Core Matched,2032,FHB102-2,Fundamentals of human body II,LEC,1,MC 145 TH MC,MC,100,200,195,95,195.0,MON,1300,1350
+Medicine,Core Matched,2032,FHB102-2,Fundamentals of human body II,LEC,1,MC 145 TH MC,MC,100,200,195,95,195.0,MON,1600,1650
+Medicine,Core Matched,2032,FHB102-2,Fundamentals of human body II,LEC,1,MC 145 TH MC,MC,100,200,195,95,195.0,SAT,1100,1150
+Medicine,Core Matched,2139,STA101,Biostatistics,LEC,3,KC KC1,KC,110,250,203,93,184.5,SAT,1500,1550
+Medicine,Core Matched,2048,ELME,Electron microscopy,LEC,1,SS 219B TH SS,SS,250,500,341,91,136.4,TU,1800,1850
+Physical Therapy,Core Matched,8117,ANATPT111,Human Anatomy I,LEC,1,MC 457 TH MC,MC,400,500,489,89,122.2,WE,1300,1455
+Medicine,Core Matched,2138,BIO101,Fundamentals of molecular bioc,LEC,3,KC KC1,KC,110,250,195,85,177.3,MON,1100,1250
+Physical Therapy,Core Matched,7396,BS355,Research and Medical Statistic,LEC,1,SS 318B TH SS,SS,250,300,332,82,132.8,TU,0900,1059
+Medicine,Core Matched,2031,FHB102-1,Fundamentals of human body II,LEC,1,MC 145 TH MC,MC,100,200,179,79,179.0,SAT,1300,1450
+Medicine,Core Matched,2031,FHB102-1,Fundamentals of human body II,LEC,1,MC 145 TH MC,MC,100,200,179,79,179.0,SAT,1700,1750
+Nursing,Core Matched,4071,BACT-201,Microbiology,LEC,1,SS 419 TH SS,SS,250,400,327,77,130.8,SUN,1300,1459
+Medicine,Core Matched,2036,ETH102,Medical ethics I (to include r,LEC,1,MC 145 TH MC,MC,100,260,176,76,176.0,TU,1600,1655
+Medicine,Core Matched,2034,MSK102-2,Musculoskeletal and Integument,LEC,1,MC 145 TH MC,MC,100,200,176,76,176.0,MON,1700,1750
+Medicine,Core Matched,2034,MSK102-2,Musculoskeletal and Integument,LEC,1,MC 145 TH MC,MC,100,200,176,76,176.0,MON,1400,1550
+Medicine,Core Matched,2034,MSK102-2,Musculoskeletal and Integument,LEC,1,MC 145 TH MC,MC,100,200,176,76,176.0,SAT,1200,1250
+Physical Therapy,Core Matched,7443,REHA311,Rehabilitation,LEC,2,SS 420 TH SS,SS,250,300,315,65,126.0,TU,1300,1459
+Nursing,Non-Core / Excluded,3937,NUR404P,Clinical practice Nursing lead,PRA,A,MC 451 R MC,MC,36,101,100,64,277.8,SUN,0900,1759
+Physical Therapy,Core Matched,7454,PHAR311PT,Pharmacology For Physical Ther,LEC,2,SS 421 TH SS,SS,250,300,311,61,124.4,TU,1700,1859
+Medicine,Non-Core / Excluded,2363,LDSE,Leadership skills,LEC,1,MC OFFICE,MC,10,50,65,55,650.0,TH,0700,0715
+Medicine,Core Matched,2035,BIO102,Fundamentals of Medical Bioche,LEC,1,MC 145 TH MC,MC,100,150,155,55,155.0,SAT,1500,1650
+Nursing,Core Matched,7937,BACT-201,Microbiology,PRA,E,BS 604 LB BS,BS,50,101,102,52,204.0,SUN,1100,1259
+Nursing,Core Matched,4040,PHY-101,Human physiology,LEC,1,SS 418 TH SS,SS,250,280,301,51,120.4,WE,1500,1659
+Nursing,Core Matched,4082,EPD301,Epidemiology,LEC,1,MC 457 TH MC,MC,400,451,451,51,112.8,SUN,1400,1559
+Medicine,Core Matched,2033,MSK102-1,Musculoskeletal and Integument,LEC,1,MC 145 TH MC,MC,100,150,150,50,150.0,MON,1100,1250
+Physical Therapy,Core Matched,7378,BS341,Hydrotherapy,LEC,2,SS 421 TH SS,SS,250,300,300,50,120.0,MON,1300,1359
+Physical Therapy,Core Matched,7448,BS357,Management & Clinical Decision,LEC,3,SS 318B TH SS,SS,250,300,300,50,120.0,WE,1100,1259
+Physical Therapy,Core Matched,7342,PAPH311PT,Pathophysiology,LEC,1,SS 318B TH SS,SS,250,300,300,50,120.0,MON,1100,1159
+Physical Therapy,Core Matched,7455,BIOM.311,Biomechanics IV,LEC,1,SS 421 TH SS,SS,250,300,298,48,119.2,WE,1300,1359
+Nursing,Core Matched,4183,BACT-201,Microbiology,PRA,C,SS 402 LB SS,SS,50,96,96,46,192.0,WE,1500,1659
+Nursing,Core Matched,7934,BACT-201,Microbiology,PRA,D,BS 604 LB BS,BS,50,96,96,46,192.0,SAT,1700,1859
+Physical Therapy,Core Matched,7755,GYPD.521,Motor Development Across Life,LEC,1,MC 501 TH MC,MC,170,250,216,46,127.1,WE,0900,1159
+Physical Therapy,Core Matched,7728,BIOC111PT,Biochemistry I,LEC,2,SS 420 TH SS,SS,250,301,296,46,118.4,SAT,1100,1259
+Physical Therapy,Core Matched,7730,HIST111PT,Histology,LEC,1,SS 420 TH SS,SS,250,300,296,46,118.4,SAT,0900,1059
+Physical Therapy,Core Matched,7447,BS357,Management & Clinical Decision,LEC,1,SS 318B TH SS,SS,250,300,293,43,117.2,WE,0900,1059
+Nursing,Core Matched,4181,BACT-201,Microbiology,PRA,B,SS 402 LB SS,SS,50,91,91,41,182.0,MON,1100,1259
+Physical Therapy,Core Matched,7457,BIOM.311,Biomechanics IV,LEC,2,SS 421 TH SS,SS,250,300,289,39,115.6,WE,1400,1459
+Nursing,Core Matched,4333,BIOPH-401,Biophysics/Biomedical. Tech,PRA,B,PH 404 LB PH,PH,50,86,86,36,172.0,TU,1300,1459
+Dentistry,Core Matched,1447,GANAT102,General Anatomy102,LEC,1,SS 206 R SS,SS,90,120,126,36,140.0,TH,1200,1250
+Dentistry,Core Matched,1423,PHYS.101,Physics 101,LEC,2,PH 216 TH PH,PH,250,282,286,36,114.4,TU,1400,1450
+Physical Therapy,Core Matched,7437,REHA311,Rehabilitation,LEC,1,SS 420 TH SS,SS,250,300,285,35,114.0,TU,1100,1259
+Nursing,Core Matched,8199,BACT-201,Microbiology,PRA,H,SS 402 LB SS,SS,50,84,84,34,168.0,WE,1700,1859
+Dentistry,Core Matched,1478,DMAT.201,Dental Biomaterials 201,LEC,1,PH 416 TH PH,PH,250,280,284,34,113.6,MON,1300,1450
+Physical Therapy,Core Matched,8167,MIC311E,Infection Control,LEC,2,SS 421 TH SS,SS,250,280,284,34,113.6,WE,1600,1659
+Nursing,Core Matched,4326,BIOPH-401,Biophysics/Biomedical. Tech,PRA,A,PH 404 LB PH,PH,50,82,82,32,164.0,TU,0900,1059
+Dentistry,Core Matched,1480,DMAT.201,Dental Biomaterials 201,LEC,3,PH 216 TH PH,PH,250,275,282,32,112.8,MON,1100,1250
+Dentistry,Core Matched,1503,GPATH201,General Pathology 201,PRA,A,PH 215 TH PH,PH,250,280,282,32,112.8,SAT,1000,1050
+Physical Therapy,Core Matched,7353,PAPH311PT,Pathophysiology,LEC,2,SS 318B TH SS,SS,250,300,282,32,112.8,MON,1200,1259
+Nursing,Core Matched,4336,BIOPH-401,Biophysics/Biomedical. Tech,PRA,C,PH 404 LB PH,PH,50,81,81,31,162.0,TU,1500,1659
+Dentistry,Core Matched,1505,GPATH201,General Pathology 201,PRA,C,PH 215 TH PH,PH,250,280,281,31,112.4,WE,1000,1050
+Dentistry,Core Matched,1497,GPHYS201,General Physiology 201,LEC,1,PH 216 TH PH,PH,250,280,281,31,112.4,TU,1100,1250
+Dentistry,Core Matched,1500,GPATH201,General Pathology 201,LEC,1,PH 215 TH PH,PH,250,280,280,30,112.0,SAT,0900,0950
+Nursing,Core Matched,4075,BACT-201,Microbiology,LEC,2,SS 419 TH SS,SS,250,300,280,30,112.0,SUN,1500,1659
+Physical Therapy,Core Matched,7452,PHAR311PT,Pharmacology For Physical Ther,LEC,1,SS 421 TH SS,SS,250,300,279,29,111.6,TU,1300,1459
+Dentistry,Core Matched,1501,GPATH201,General Pathology 201,LEC,2,PH 215 TH PH,PH,250,277,278,28,111.2,SAT,1500,1550
+Physical Therapy,Core Matched,8166,MIC311E,Infection Control,LEC,1,SS 420 TH SS,SS,250,275,277,27,110.8,MON,1200,1259
+Nursing,Core Matched,7939,BACT-201,Microbiology,PRA,F,BS 604 LB BS,BS,50,85,76,26,152.0,MON,1700,1859
+Dentistry,Core Matched,1363,HDENT.101,Human Dentition 101,LEC,2,PH 215 TH PH,PH,250,282,275,25,110.0,MON,1100,1250
+Dentistry,Core Matched,1506,OBIOL.201,Oral Biology 201,LEC,1,PH 416 TH PH,PH,250,270,275,25,110.0,TU,1500,1650
+Medicine,Non-Core / Excluded,2151,ACTHE505,T eam Sports I :Handball,PRA,C,ACT 6 LB ACT,ACT,50,75,74,24,148.0,MON,0900,0950
+Medicine,Core Matched,2067,MET202,metabolism II,LEC,1,MC 145 TH MC,MC,100,150,124,24,124.0,WE,1300,1450
+Dentistry,Core Matched,1362,HDENT.101,Human Dentition 101,LEC,1,PH 215 TH PH,PH,250,280,274,24,109.6,MON,0900,1050
+Dentistry,Core Matched,1425,PHYS.101,Physics 101,PRA,A,PH 304 LB PH,PH,30,51,53,23,176.7,MON,1500,1650
+Dentistry,Core Matched,1498,GPHYS201,General Physiology 201,LEC,2,PH 416 TH PH,PH,250,270,273,23,109.2,TU,1300,1450
+Medicine,Non-Core / Excluded,2189,ACT513E,Plastic Arts,PRA,A,ACT 4 LB ACT,ACT,50,66,72,22,144.0,SAT,0900,0950
+Nursing,Core Matched,6664,BIOC-102,Biochemestry,PRA,0,SS 402 LB SS,SS,50,70,72,22,144.0,SUN,1300,1450
+Nursing,Core Matched,4149,HS-302,Health informatics management,LEC,1,SS 410 R SS,SS,90,150,111,21,123.3,MON,1200,1359
+Dentistry,Core Matched,1459,ANAT201.,Head & Neck Anatomy 201,LEC,1,PH 215 TH PH,PH,250,270,271,21,108.4,SAT,1100,1250
+Dentistry,Core Matched,1502,GPATH201,General Pathology 201,LEC,3,PH 215 TH PH,PH,250,270,271,21,108.4,WE,0900,0950
+Dentistry,Core Matched,1439,PHYS.101,Physics 101,PRA,O,PH 304 LB PH,PH,30,50,50,20,166.7,SAT,1300,1450
+Dentistry,Core Matched,1437,PHYS.101,Physics 101,PRA,M,PH 304 LB PH,PH,30,47,49,19,163.3,TH,0900,1050
+Dentistry,Core Matched,1428,PHYS.101,Physics 101,PRA,D,PH 304 LB PH,PH,30,50,49,19,163.3,MON,1300,1450
+Dentistry,Core Matched,1432,PHYS.101,Physics 101,PRA,H,PH 304 LB PH,PH,30,47,49,19,163.3,MON,0900,1050
+Nursing,Core Matched,4267,PARA202,Parasitology,LEC,1,MC 468 R MC,MC,60,80,79,19,131.7,TU,1300,1459
+Dentistry,Core Matched,1507,OBIOL.201,Oral Biology 201,LEC,2,PH 216 TH PH,PH,250,265,269,19,107.6,TU,0900,1050
+Dentistry,Core Matched,1577,OPDEN301,Technology of Operative Dentis,LEC,1,PH 416 TH PH,PH,250,250,269,19,107.6,TU,1100,1250
+Medicine,Non-Core / Excluded,2190,ACT513E,Plastic Arts,PRA,B,ACT 4 LB ACT,ACT,50,65,68,18,136.0,SAT,1000,1050
+Nursing,Core Matched,7999,BIOPH-401,Biophysics/Biomedical. Tech,PRA,F,BS 604 LB BS,BS,50,68,68,18,136.0,TU,1300,1450
+Physical Therapy,Core Matched,7599,RAD.412PT,Radio diagnosis,LEC,1,SS 411 R SS,SS,90,110,108,18,120.0,TU,1500,1555
+Dentistry,Core Matched,1578,OPDEN301,Technology of Operative Dentis,LEC,2,PH 416 TH PH,PH,250,250,268,18,107.2,SUN,1100,1250
+Dentistry,Core Matched,1430,PHYS.101,Physics 101,PRA,F,PH 304 LB PH,PH,30,47,47,17,156.7,SAT,0900,1050
+Dentistry,Core Matched,1431,PHYS.101,Physics 101,PRA,G,PH 304 LB PH,PH,30,48,47,17,156.7,SAT,1500,1650
+Dentistry,Core Matched,1427,PHYS.101,Physics 101,PRA,C,PH 304 LB PH,PH,30,48,47,17,156.7,SUN,1100,1250
+Medicine,Non-Core / Excluded,2173,ACT509E,Scouting and Camping,PRA,C,ACT 1 LB ACT,ACT,50,50,67,17,134.0,MON,0900,0950
+Medicine,Non-Core / Excluded,2166,ACTAE507,Lifetime Sports:Aerobics,PRA,B,ACT 10 LB ACT,ACT,50,50,67,17,134.0,SAT,1000,1050
+Nursing,Core Matched,4166,BIOC-102,Biochemestry,LEC,1,SS 412 R SS,SS,90,110,107,17,118.9,SAT,0900,1059
+Dentistry,Core Matched,1426,PHYS.101,Physics 101,PRA,B,PH 304 LB PH,PH,30,48,46,16,153.3,MON,1100,1250
+Dentistry,Core Matched,1434,PHYS.101,Physics 101,PRA,J,PH 304 LB PH,PH,30,45,46,16,153.3,SUN,1300,1450
+Dentistry,Core Matched,1433,PHYS.101,Physics 101,PRA,I,PH 304 LB PH,PH,30,45,46,16,153.3,TU,1100,1250
+Dentistry,Core Matched,1441,PHYS.101,Physics 101,PRA,T,PH 304 LB PH,PH,30,48,46,16,153.3,TH,1300,1450
+Dentistry,Core Matched,1435,PHYS.101,Physics 101,PRA,K,PH 304 LB PH,PH,30,47,46,16,153.3,TU,0900,1050
+Medicine,Non-Core / Excluded,2187,ACT511E,Music,PRA,C1,ACT 5 LB ACT,ACT,50,65,66,16,132.0,MON,0900,0950
+Medicine,Non-Core / Excluded,2183,ACT511E,Music,PRA,A,ACT 9 LB ACT,ACT,50,65,66,16,132.0,SAT,0900,0950
+Physical Therapy,Core Matched,7628,MED.312PT,Clinical Medicine For Cardiova,LEC,1,MC 501 TH MC,MC,170,200,186,16,109.4,TU,1600,1755
+Dentistry,Core Matched,1381,BIOL101.,Cell Biology and Genetics 101,LEC,1,PH 216 TH PH,PH,250,270,266,16,106.4,TU,1300,1350
+Dentistry,Core Matched,1504,GPATH201,General Pathology 201,PRA,B,PH 215 TH PH,PH,250,270,266,16,106.4,SAT,1600,1650
+Dentistry,Core Matched,1895,PHYS.101,Physics 101,PRA,Q,PH 304 LB PH,PH,30,47,45,15,150.0,TH,1500,1650
+Dentistry,Core Matched,1438,PHYS.101,Physics 101,PRA,N,PH 304 LB PH,PH,30,45,45,15,150.0,SUN,0900,1050
+Dentistry,Core Matched,1436,PHYS.101,Physics 101,PRA,L,PH 304 LB PH,PH,30,45,45,15,150.0,TU,1300,1450
+Medicine,Non-Core / Excluded,2159,ACTBE506,T eam Sports I :Basketball,PRA,C,ACT 14 LB ACT,ACT,50,60,65,15,130.0,MON,0900,0950
+Nursing,Core Matched,8197,BACT-201,Microbiology,PRA,I,BS 604 LB BS,BS,50,70,65,15,130.0,TU,1700,1859
+Dentistry,Core Matched,1424,PHYS.101,Physics 101,LEC,3,PH 416 TH PH,PH,250,275,265,15,106.0,MON,1100,1150
+Dentistry,Core Matched,1896,PHYS.101,Physics 101,PRA,R,PH 304 LB PH,PH,30,45,44,14,146.7,SAT,1100,1250
+Physical Therapy,Core Matched,7427,BS355,Research and Medical Statistic,LEC,2,SS 318B TH SS,SS,250,300,264,14,105.6,TU,1100,1259
+Dentistry,Core Matched,1897,PHYS.101,Physics 101,PRA,S,PH 304 LB PH,PH,30,45,43,13,143.3,SUN,1500,1650
+Nursing,Core Matched,4235,NEPH402E,Nephrology,LEC,1,SS 410 R SS,SS,90,103,103,13,114.4,TU,0900,1059
+Medicine,Core Matched,2065,DHB202-2,digestive and hepatobiliary sy,LEC,1,MC 145 TH MC,MC,100,150,113,13,113.0,WE,1100,1250
+Medicine,Core Matched,2065,DHB202-2,digestive and hepatobiliary sy,LEC,1,MC 145 TH MC,MC,100,150,113,13,113.0,WE,1500,1650
+Medicine,Core Matched,2065,DHB202-2,digestive and hepatobiliary sy,LEC,1,MC 145 TH MC,MC,100,150,113,13,113.0,TU,1300,1450
+Medicine,Non-Core / Excluded,2177,ACT509E,Scouting and Camping,PRA,C1,ACT 2 LB ACT,ACT,50,50,61,11,122.0,MON,0900,0950
+Medicine,Non-Core / Excluded,2191,ACT513E,Plastic Arts,PRA,C,ACT 4 LB ACT,ACT,50,60,61,11,122.0,MON,0900,0950
+Medicine,Core Matched,2064,DHB202-1,digestive and hepatobiliary sy,LEC,1,MC 145 TH MC,MC,100,150,111,11,111.0,TU,1100,1250
+Medicine,Core Matched,2064,DHB202-1,digestive and hepatobiliary sy,LEC,1,MC 145 TH MC,MC,100,150,111,11,111.0,SUN,1400,1550
+Medicine,Core Matched,2064,DHB202-1,digestive and hepatobiliary sy,LEC,1,MC 145 TH MC,MC,100,150,111,11,111.0,TU,1500,1550
+Medicine,Core Matched,2128,GSUR602,General Surgery,LEC,1,MC OFFICE,MC,10,100,20,10,200.0,MON,1300,1425
+Dentistry,Core Matched,1429,PHYS.101,Physics 101,PRA,E,PH 304 LB PH,PH,30,50,40,10,133.3,TU,1500,1650
+Nursing,Core Matched,8240,NUR.408E,Perioperative Nursing,LEC,1,MC 402 R MC,MC,30,40,40,10,133.3,SAT,1100,1359
+Medicine,Non-Core / Excluded,2163,ACTFE507,Lifetime Sports:Fitness,PRA,C,ACT 11 LB ACT,ACT,50,60,60,10,120.0,MON,0900,0950
+Physical Therapy,Core Matched,8041,HPHY111PT,Human Physiology I,PRA,E,MC 435 R MC,MC,70,80,80,10,114.3,WE,1300,1455
+Physical Therapy,Core Matched,8039,HPHY111PT,Human Physiology I,PRA,C,MC 435 R MC,MC,70,80,80,10,114.3,WE,0900,1055
+Medicine,Core Matched,2093,GSUR401,General Surgery,LEC,1,MC OFFICE,MC,10,100,19,9,190.0,MON,1430,1555
+Nursing,Core Matched,4131,HS-104,Communication & Human relation,LEC,1,MC 401 R MC,MC,30,40,39,9,130.0,MON,1300,1459
+Medicine,Non-Core / Excluded,2180,ACT510E,Acting,PRA,B,ACT 3 LB ACT,ACT,50,50,59,9,118.0,SAT,1000,1050
+Medicine,Non-Core / Excluded,2167,ACTAE507,Lifetime Sports:Aerobics,PRA,C,ACT 10 LB ACT,ACT,50,60,59,9,118.0,MON,0900,0950
+Physical Therapy,Core Matched,8037,HPHY111PT,Human Physiology I,PRA,A,MC 435 R MC,MC,70,80,79,9,112.9,MON,0900,1055
+Physical Therapy,Core Matched,8040,HPHY111PT,Human Physiology I,PRA,D,MC 435 R MC,MC,70,80,79,9,112.9,WE,1100,1255
+Medicine,Core Matched,2373,ELME,Electron microscopy,LEC,6,MC OFFICE,MC,10,0,18,8,180.0,TH,1030,1035
+Dentistry,Core Matched,1397,BIOL101.,Cell Biology and Genetics 101,PRA,M,BS 625 LB BS,BS,50,55,58,8,116.0,TH,1300,1450
+Dentistry,Core Matched,1412,GCHEM.101,General Chemistry 101,PRA,H,SS 402 LB SS,SS,50,55,58,8,116.0,SAT,1300,1450
+Medicine,Non-Core / Excluded,2171,ACT509E,Scouting and Camping,PRA,A,ACT 1 LB ACT,ACT,50,50,58,8,116.0,SAT,0900,0950
+Medicine,Non-Core / Excluded,2179,ACT510E,Acting,PRA,A,ACT 3 LB ACT,ACT,50,50,58,8,116.0,SAT,0900,0950
+Medicine,Non-Core / Excluded,2165,ACTAE507,Lifetime Sports:Aerobics,PRA,A,ACT 10 LB ACT,ACT,50,50,58,8,116.0,SAT,0900,0950
+Medicine,Non-Core / Excluded,2150,ACTHE505,T eam Sports I :Handball,PRA,B,ACT 13 LB ACT,ACT,50,50,58,8,116.0,SAT,1000,1050
+Nursing,Core Matched,3776,ANAT-102,Human Anatomy II,LEC,1,MC 451 R MC,MC,36,100,43,7,119.4,SAT,1100,1259
+Dentistry,Core Matched,1392,BIOL101.,Cell Biology and Genetics 101,PRA,H,BS 625 LB BS,BS,50,56,57,7,114.0,SUN,1300,1450
+Dentistry,Core Matched,1414,GCHEM.101,General Chemistry 101,PRA,J,SS 402 LB SS,SS,50,53,57,7,114.0,SUN,1100,1250
+Medicine,Non-Core / Excluded,2181,ACT510E,Acting,PRA,C,ACT 3 LB ACT,ACT,50,50,57,7,114.0,MON,0900,0950
+Medicine,Non-Core / Excluded,2184,ACT511E,Music,PRA,B,ACT 9 LB ACT,ACT,50,60,57,7,114.0,SAT,1000,1050
+Physical Therapy,Core Matched,8038,HPHY111PT,Human Physiology I,PRA,B,MC 435 R MC,MC,70,80,77,7,110.0,MON,1100,1255
+Physical Therapy,Core Matched,8045,HPHY111PT,Human Physiology I,PRA,I,MC 445 R MC,MC,70,80,77,7,110.0,MON,1100,1255
+Medicine,Core Matched,2066,END202,endocrine system,LEC,1,MC 145 TH MC,MC,100,150,107,7,107.0,SUN,1100,1350
+Physical Therapy,Core Matched,7772,BS231,Therapeutic Exercises,PRA,BM,MC 371 LB MC,MC,30,30,36,6,120.0,MON,1300,1659
+Physical Therapy,Core Matched,7768,CAPU324,Physical Therapy for Pulmonar,PRA,AM,MC 383 LB MC,MC,30,35,36,6,120.0,SUN,1100,1455
+Dentistry,Core Matched,1391,BIOL101.,Cell Biology and Genetics 101,PRA,G,BS 625 LB BS,BS,50,56,56,6,112.0,SUN,1100,1250
+Dentistry,Core Matched,1394,BIOL101.,Cell Biology and Genetics 101,PRA,J,BS 625 LB BS,BS,50,55,56,6,112.0,SAT,0900,1050
+Dentistry,Core Matched,1390,BIOL101.,Cell Biology and Genetics 101,PRA,F,BS 625 LB BS,BS,50,56,56,6,112.0,TU,1100,1250
+Medicine,Non-Core / Excluded,2185,ACT511E,Music,PRA,C,ACT 8 LB ACT,ACT,50,60,56,6,112.0,MON,0900,0950
+Medicine,Non-Core / Excluded,2158,ACTBE506,T eam Sports I :Basketball,PRA,B,ACT 14 LB ACT,ACT,50,50,56,6,112.0,SAT,1000,1050
+Dentistry,Core Matched,1529,MICBIO202,General microbiology 202,LEC,1,SS 206 R SS,SS,90,90,96,6,106.7,WE,1300,1450
+Medicine,Core Matched,2377,HMDE,History of medicine,LEC,6,MC OFFICE,MC,10,0,15,5,150.0,TH,1110,1115
+Physical Therapy,Core Matched,7789,BS231,Therapeutic Exercises,PRA,MM,MC 375 LB MC,MC,30,30,35,5,116.7,TU,1300,1659
+Physical Therapy,Core Matched,7781,BS231,Therapeutic Exercises,PRA,HM,MC 370 LB MC,MC,30,30,35,5,116.7,MON,1300,1659
+Physical Therapy,Core Matched,7771,BS231,Therapeutic Exercises,PRA,AM,MC 360 LB MC,MC,30,30,35,5,116.7,MON,1300,1659
+Dentistry,Core Matched,1387,BIOL101.,Cell Biology and Genetics 101,PRA,C,BS 625 LB BS,BS,50,56,55,5,110.0,MON,1300,1450
+Dentistry,Core Matched,1386,BIOL101.,Cell Biology and Genetics 101,PRA,B,BS 625 LB BS,BS,50,55,55,5,110.0,SUN,0900,1050
+Dentistry,Core Matched,1401,BIOL101.,Cell Biology and Genetics 101,PRA,Q,BS 625 LB BS,BS,50,56,55,5,110.0,MON,1700,1850
+Dentistry,Core Matched,1396,BIOL101.,Cell Biology and Genetics 101,PRA,L,BS 625 LB BS,BS,50,56,55,5,110.0,TH,1500,1650
+Dentistry,Core Matched,1400,BIOL101.,Cell Biology and Genetics 101,PRA,P,BS 625 LB BS,BS,50,56,55,5,110.0,SUN,1700,1850
+Dentistry,Core Matched,1384,BIOL101.,Cell Biology and Genetics 101,PRA,A,BS 625 LB BS,BS,50,56,55,5,110.0,SAT,1300,1450
+Dentistry,Core Matched,1395,BIOL101.,Cell Biology and Genetics 101,PRA,K,BS 625 LB BS,BS,50,56,55,5,110.0,SAT,1700,1850
+Dentistry,Core Matched,1398,BIOL101.,Cell Biology and Genetics 101,PRA,N,BS 625 LB BS,BS,50,57,55,5,110.0,TH,0900,1050
+Dentistry,Core Matched,1377,HDENT.101,Human Dentition 101,PRA,M,MC 516 LB MC,MC,50,54,55,5,110.0,SAT,1500,1650
+Dentistry,Core Matched,1375,HDENT.101,Human Dentition 101,PRA,K,MC 516 LB MC,MC,50,54,55,5,110.0,TH,1500,1650
+Dentistry,Core Matched,1372,HDENT.101,Human Dentition 101,PRA,H,MC 516 LB MC,MC,50,54,55,5,110.0,SUN,1100,1250
+Dentistry,Core Matched,1374,HDENT.101,Human Dentition 101,PRA,J,MC 516 LB MC,MC,50,54,55,5,110.0,TU,1500,1650
+Nursing,Core Matched,3802,HS-403,Research methodology,LEC,1,MC 457 TH MC,MC,400,500,405,5,101.2,SAT,1500,1650
+Medicine,Core Matched,2113,GSUR.502,General Surgery,LEC,1,MC OFFICE,MC,10,100,14,4,140.0,TU,1300,1425
+Physical Therapy,Core Matched,7489,ANATPT212,Human Anatomy IV,PRA,A,MC 510 R MC,MC,30,70,34,4,113.3,SAT,1100,1259
+Physical Therapy,Core Matched,7798,BS231,Therapeutic Exercises,PRA,RM,MC 370 LB MC,MC,30,30,34,4,113.3,WE,0900,1259
+Physical Therapy,Core Matched,7806,BS231,Therapeutic Exercises,PRA,XM,MC 318 LB MC,MC,30,30,34,4,113.3,WE,0900,1259
+Physical Therapy,Core Matched,7795,BS231,Therapeutic Exercises,PRA,PF,MC 318 LB MC,MC,30,30,34,4,113.3,TU,1300,1659
+Nursing,Core Matched,8243,ANEST402E,Anesthesia,LEC,1,MC 451 R MC,MC,36,40,40,4,111.1,TU,0900,1059
+Dentistry,Core Matched,1388,BIOL101.,Cell Biology and Genetics 101,PRA,D,BS 625 LB BS,BS,50,55,54,4,108.0,MON,1100,1250
+Dentistry,Core Matched,1481,DMAT.201,Dental Biomaterials 201,PRA,A,PH LAB2 LB PH,PH,50,52,54,4,108.0,TH,0900,1050
+Dentistry,Core Matched,1490,DMAT.201,Dental Biomaterials 201,PRA,J,PH LAB5 LB PH,PH,50,51,54,4,108.0,TU,0900,1050
+Dentistry,Core Matched,1405,GCHEM.101,General Chemistry 101,PRA,A,SS 402 LB SS,SS,50,54,54,4,108.0,MON,1300,1450
+Dentistry,Core Matched,1370,HDENT.101,Human Dentition 101,PRA,F,MC 516 LB MC,MC,50,56,54,4,108.0,SUN,1300,1450
+Dentistry,Core Matched,1378,HDENT.101,Human Dentition 101,PRA,N,MC 516 LB MC,MC,50,54,54,4,108.0,SUN,1700,1850
+Dentistry,Core Matched,1376,HDENT.101,Human Dentition 101,PRA,L,MC 519 LB MC,MC,50,55,54,4,108.0,TU,1700,1850
+Dentistry,Core Matched,1380,HDENT.101,Human Dentition 101,PRA,P,MC 516 LB MC,MC,50,54,54,4,108.0,WE,1100,1250
+Dentistry,Core Matched,1373,HDENT.101,Human Dentition 101,PRA,I,MC 516 LB MC,MC,50,54,54,4,108.0,TH,0900,1050
+Physical Therapy,Core Matched,7735,HIST111PT,Histology,PRA,A,MC 435 R MC,MC,70,75,74,4,105.7,SAT,1100,1259
+Nursing,Core Matched,9066,NUR303,Therapeutic nutrition,LEC,2,SS 419 TH SS,SS,250,253,254,4,101.6,TU,0900,1059
+Physical Therapy,Core Matched,7383,BS341,Hydrotherapy,LEC,3,SS 421 TH SS,SS,250,300,254,4,101.6,MON,1400,1459
+Physical Therapy,Core Matched,7682,BS211,Evaluation / Measurements I,PRA,AM,MC 360 LB MC,MC,30,30,33,3,110.0,MON,0900,1259
+Physical Therapy,Core Matched,7787,BS231,Therapeutic Exercises,PRA,KF,MC 371 LB MC,MC,30,30,33,3,110.0,TU,1300,1659
+Physical Therapy,Core Matched,7790,BS231,Therapeutic Exercises,PRA,NM,MC 383 LB MC,MC,30,30,33,3,110.0,TU,1300,1659
+Physical Therapy,Core Matched,7792,BS231,Therapeutic Exercises,PRA,OM,MC 317 LB MC,MC,30,30,33,3,110.0,TU,1300,1659
+Dentistry,Core Matched,1389,BIOL101.,Cell Biology and Genetics 101,PRA,E,BS 625 LB BS,BS,50,56,53,3,106.0,MON,0900,1050
+Dentistry,Core Matched,1399,BIOL101.,Cell Biology and Genetics 101,PRA,O,BS 625 LB BS,BS,50,55,53,3,106.0,TU,1700,1850
+Dentistry,Core Matched,1485,DMAT.201,Dental Biomaterials 201,PRA,E,PH LAB7 LB PH,PH,50,52,53,3,106.0,MON,0900,1050
+Dentistry,Core Matched,1489,DMAT.201,Dental Biomaterials 201,PRA,I,PH LAB2 LB PH,PH,50,50,53,3,106.0,TH,1300,1450
+Dentistry,Core Matched,1496,DMAT.201,Dental Biomaterials 201,PRA,P,PH LAB5 LB PH,PH,50,51,53,3,106.0,SAT,1500,1650
+Dentistry,Core Matched,1482,DMAT.201,Dental Biomaterials 201,PRA,B,PH LAB5 LB PH,PH,50,52,53,3,106.0,WE,1300,1450
+Dentistry,Core Matched,1486,DMAT.201,Dental Biomaterials 201,PRA,F,PH LAB5 LB PH,PH,50,52,53,3,106.0,WE,1500,1650
+Dentistry,Core Matched,1484,DMAT.201,Dental Biomaterials 201,PRA,D,PH LAB5 LB PH,PH,50,52,53,3,106.0,WE,1100,1250
+Dentistry,Core Matched,1495,DMAT.201,Dental Biomaterials 201,PRA,O,PH LAB5 LB PH,PH,50,52,53,3,106.0,TU,1500,1650
+Dentistry,Core Matched,1410,GCHEM.101,General Chemistry 101,PRA,F,SS 402 LB SS,SS,50,54,53,3,106.0,MON,0900,1050
+Dentistry,Core Matched,1406,GCHEM.101,General Chemistry 101,PRA,B,SS 402 LB SS,SS,50,52,53,3,106.0,SAT,0900,1050
+Dentistry,Core Matched,1407,GCHEM.101,General Chemistry 101,PRA,C,SS 402 LB SS,SS,50,52,53,3,106.0,SUN,0900,1050
+Dentistry,Core Matched,1368,HDENT.101,Human Dentition 101,PRA,D,MC 516 LB MC,MC,50,56,53,3,106.0,SUN,0900,1050
+Dentistry,Core Matched,1379,HDENT.101,Human Dentition 101,PRA,O,MC 516 LB MC,MC,50,56,53,3,106.0,MON,1100,1250
+Dentistry,Core Matched,1366,HDENT.101,Human Dentition 101,PRA,B,MC 516 LB MC,MC,50,55,53,3,106.0,SAT,1300,1450
+Dentistry,Core Matched,1367,HDENT.101,Human Dentition 101,PRA,C,MC 516 LB MC,MC,50,55,53,3,106.0,SAT,0900,1050
+Dentistry,Core Matched,1522,OBIOL.201,Oral Biology 201,PRA,N,MC 519 LB MC,MC,50,52,53,3,106.0,TH,1500,1650
+Dentistry,Core Matched,1516,OBIOL.201,Oral Biology 201,PRA,H,MC 519 LB MC,MC,50,52,53,3,106.0,MON,1500,1650
+Dentistry,Core Matched,1510,OBIOL.201,Oral Biology 201,PRA,B,MC 519 LB MC,MC,50,52,53,3,106.0,SUN,0900,1050
+Dentistry,Core Matched,1512,OBIOL.201,Oral Biology 201,PRA,D,MC 519 LB MC,MC,50,52,53,3,106.0,TU,1300,1450
+Dentistry,Core Matched,1520,OBIOL.201,Oral Biology 201,PRA,L,MC 516 LB MC,MC,50,53,53,3,106.0,MON,1500,1650
+Dentistry,Core Matched,1509,OBIOL.201,Oral Biology 201,PRA,A,MC 519 LB MC,MC,50,52,53,3,106.0,SAT,1300,1450
+Dentistry,Core Matched,1517,OBIOL.201,Oral Biology 201,PRA,I,MC 519 LB MC,MC,50,52,53,3,106.0,SUN,1500,1650
+Medicine,Non-Core / Excluded,2176,ACT509E,Scouting and Camping,PRA,B1,ACT 2 LB ACT,ACT,50,51,53,3,106.0,SAT,1000,1050
+Medicine,Non-Core / Excluded,2172,ACT509E,Scouting and Camping,PRA,B,ACT 1 LB ACT,ACT,50,50,53,3,106.0,SAT,1000,1050
+Physical Therapy,Core Matched,7750,HIST111PT,Histology,PRA,G,MC 435 R MC,MC,70,75,73,3,104.3,TU,1100,1259
+Medicine,Core Matched,2099,IMED402,Internal Medicine,LEC,1,MC OFFICE,MC,10,100,12,2,120.0,SUN,1430,1555
+Physical Therapy,Core Matched,7683,BS211,Evaluation / Measurements I,PRA,BM,MC 371 LB MC,MC,30,30,32,2,106.7,MON,0900,1259
+Physical Therapy,Core Matched,7700,BS211,Evaluation / Measurements I,PRA,RM,MC 371 LB MC,MC,30,30,32,2,106.7,TH,0900,1259
+Physical Therapy,Core Matched,7913,BS221,Electrotherapy I,PRA,F,MC 375 LB MC,MC,30,30,32,2,106.7,TU,0900,1059
+Physical Therapy,Core Matched,7910,BS221,Electrotherapy I,PRA,D,MC 371 LB MC,MC,30,30,32,2,106.7,TU,0900,1059
+Physical Therapy,Core Matched,7916,BS221,Electrotherapy I,PRA,H,MC 317 LB MC,MC,30,30,32,2,106.7,TU,0900,1059
+Physical Therapy,Core Matched,7933,BS221,Electrotherapy I,PRA,P,MC 383 LB MC,MC,30,30,32,2,106.7,TU,1100,1259
+Physical Therapy,Core Matched,7786,BS231,Therapeutic Exercises,PRA,JF,MC 370 LB MC,MC,30,30,32,2,106.7,TU,1300,1659
+Physical Therapy,Core Matched,7851,MUSK422,Physical Diagnosis & Examinati,PRA,GM,MC 317 LB MC,MC,30,28,32,2,106.7,WE,1300,1459
+Dentistry,Core Matched,1487,DMAT.201,Dental Biomaterials 201,PRA,G,PH LAB2 LB PH,PH,50,52,52,2,104.0,MON,1100,1250
+Dentistry,Core Matched,1492,DMAT.201,Dental Biomaterials 201,PRA,L,PH LAB5 LB PH,PH,50,52,52,2,104.0,SAT,1100,1250
+Dentistry,Core Matched,1483,DMAT.201,Dental Biomaterials 201,PRA,C,PH LAB8 LB PH,PH,50,50,52,2,104.0,SUN,1100,1250
+Dentistry,Core Matched,1494,DMAT.201,Dental Biomaterials 201,PRA,N,PH LAB5 LB PH,PH,50,51,52,2,104.0,MON,1500,1650
+Dentistry,Core Matched,1491,DMAT.201,Dental Biomaterials 201,PRA,K,PH LAB2 LB PH,PH,50,52,52,2,104.0,MON,1300,1450
+Dentistry,Core Matched,1488,DMAT.201,Dental Biomaterials 201,PRA,H,PH LAB2 LB PH,PH,50,51,52,2,104.0,TH,1100,1250
+Dentistry,Core Matched,1493,DMAT.201,Dental Biomaterials 201,PRA,M,PH LAB2 LB PH,PH,50,51,52,2,104.0,TH,1500,1650
+Dentistry,Core Matched,1413,GCHEM.101,General Chemistry 101,PRA,I,SS 402 LB SS,SS,50,52,52,2,104.0,MON,1500,1650
+Dentistry,Core Matched,1408,GCHEM.101,General Chemistry 101,PRA,D,SS 402 LB SS,SS,50,53,52,2,104.0,SAT,1500,1650
+Dentistry,Core Matched,1411,GCHEM.101,General Chemistry 101,PRA,G,SS 402 LB SS,SS,50,56,52,2,104.0,WE,1300,1450
+Dentistry,Core Matched,1417,GCHEM.101,General Chemistry 101,PRA,M,SS 402 LB SS,SS,50,52,52,2,104.0,TU,1100,1250
+Dentistry,Core Matched,1415,GCHEM.101,General Chemistry 101,PRA,K,SS 402 LB SS,SS,50,54,52,2,104.0,SAT,1100,1250
+Dentistry,Core Matched,1371,HDENT.101,Human Dentition 101,PRA,G,MC 516 LB MC,MC,50,55,52,2,104.0,WE,1500,1650
+Dentistry,Core Matched,1369,HDENT.101,Human Dentition 101,PRA,E,MC 516 LB MC,MC,50,56,52,2,104.0,TU,1100,1250
+Dentistry,Core Matched,1385,HDENT.101,Human Dentition 101,PRA,Q,MC 516 LB MC,MC,50,55,52,2,104.0,TU,1700,1850
+Dentistry,Core Matched,1519,OBIOL.201,Oral Biology 201,PRA,K,MC 516 LB MC,MC,50,50,52,2,104.0,SUN,1500,1650
+Dentistry,Core Matched,1518,OBIOL.201,Oral Biology 201,PRA,J,MC 519 LB MC,MC,50,52,52,2,104.0,WE,0900,1050
+Dentistry,Core Matched,1515,OBIOL.201,Oral Biology 201,PRA,G,MC 519 LB MC,MC,50,52,52,2,104.0,MON,0900,1050
+Dentistry,Core Matched,1514,OBIOL.201,Oral Biology 201,PRA,F,MC 519 LB MC,MC,50,52,52,2,104.0,SUN,1100,1250
+Dentistry,Core Matched,1513,OBIOL.201,Oral Biology 201,PRA,E,MC 519 LB MC,MC,50,52,52,2,104.0,MON,1300,1450
+Dentistry,Core Matched,1524,OBIOL.201,Oral Biology 201,PRA,P,MC 519 LB MC,MC,50,52,52,2,104.0,TU,0900,1050
+Dentistry,Core Matched,1511,OBIOL.201,Oral Biology 201,PRA,C,MC 519 LB MC,MC,50,52,52,2,104.0,SAT,1700,1850
+Nursing,Core Matched,8192,BIOPH-401,Biophysics/Biomedical. Tech,PRA,I,PH 404 LB PH,PH,50,55,52,2,104.0,TU,1700,1859
+Physical Therapy,Core Matched,8044,HPHY111PT,Human Physiology I,PRA,H,MC 445 R MC,MC,70,80,72,2,102.9,MON,0900,1055
+Dentistry,Core Matched,1451,HDENT.102,Human Dentition 102,LEC,1,SS 206 R SS,SS,90,90,92,2,102.2,TU,1100,1250
+Nursing,Core Matched,3882,PPHY-102,Pathophysiology I,LEC,1,SS 218 TH SS,SS,500,506,502,2,100.4,MON,1100,1259
+Medicine,Core Matched,2112,IMED502,Internal Medicine,LEC,1,MC OFFICE,MC,10,100,11,1,110.0,TU,1130,1255
+Physical Therapy,Core Matched,7699,BS211,Evaluation / Measurements I,PRA,QM,MC 370 LB MC,MC,30,30,31,1,103.3,TH,0900,1259
+Physical Therapy,Core Matched,7694,BS211,Evaluation / Measurements I,PRA,MM,MC 380 LB MC,MC,30,30,31,1,103.3,TU,1300,1659
+Physical Therapy,Core Matched,7944,BS221,Electrotherapy I,PRA,X,MC 375 LB MC,MC,30,30,31,1,103.3,TH,1300,1459
+Physical Therapy,Core Matched,7914,BS221,Electrotherapy I,PRA,G,MC 383 LB MC,MC,30,30,31,1,103.3,TU,0900,1059
+Physical Therapy,Core Matched,7909,BS221,Electrotherapy I,PRA,C,MC 370 LB MC,MC,30,30,31,1,103.3,TU,0900,1059
+Physical Therapy,Core Matched,7935,BS221,Electrotherapy I,PRA,Q,MC 317 LB MC,MC,30,31,31,1,103.3,TU,1100,1259
+Physical Therapy,Core Matched,7918,BS221,Electrotherapy I,PRA,I,MC 318 LB MC,MC,30,30,31,1,103.3,TU,0900,1059
+Physical Therapy,Core Matched,7762,CAPU322,Physical Therapy for Cardiova,PRA,AM,MC 383 LB MC,MC,30,30,31,1,103.3,SUN,0900,1059
+Physical Therapy,Core Matched,7717,GYPD525,Physical Therapy for Pediatri,PRA,G,MC 371 LB MC,MC,30,31,31,1,103.3,WE,1300,1659
+Physical Therapy,Core Matched,7861,MUSK426,Sport Physical Therapy,PRA,EF,MC 383 LB MC,MC,30,28,31,1,103.3,WE,1500,1659
+Physical Therapy,Core Matched,7858,MUSK426,Sport Physical Therapy,PRA,BF,MC 318 LB MC,MC,30,28,31,1,103.3,WE,1500,1659
+Physical Therapy,Core Matched,7714,PROS.412,Orthotics & Prosthetics,PRA,GM,MC 377 LB MC,MC,30,30,31,1,103.3,SUN,1500,1659
+Physical Therapy,Core Matched,7294,SURGPT421,Physical Therapy for Integumen,PRA,B,MC 360 LB MC,MC,30,30,31,1,103.3,TH,0900,1059
+Physical Therapy,Core Matched,7295,SURGPT421,Physical Therapy for Integumen,PRA,C,MC 360 LB MC,MC,30,30,31,1,103.3,TH,1100,1259
+Dentistry,Core Matched,1418,GCHEM.101,General Chemistry 101,PRA,N,SS 402 LB SS,SS,50,52,51,1,102.0,WE,0900,1050
+Dentistry,Core Matched,1421,GCHEM.101,General Chemistry 101,PRA,Q,SS 402 LB SS,SS,50,54,51,1,102.0,MON,1700,1850
+Dentistry,Core Matched,1416,GCHEM.101,General Chemistry 101,PRA,L,SS 402 LB SS,SS,50,54,51,1,102.0,SUN,1500,1650
+Dentistry,Core Matched,1419,GCHEM.101,General Chemistry 101,PRA,O,SS 402 LB SS,SS,50,52,51,1,102.0,SAT,1700,1850
+Medicine,Non-Core / Excluded,2162,ACTFE507,Lifetime Sports:Fitness,PRA,B,ACT 8 LB ACT,ACT,50,50,51,1,102.0,SAT,1000,1050
+Pharmacy,Core Matched,6365,PB402,Biochemistry I,PRA,A,SS 202 LB SS,SS,55,54,56,1,101.8,TU,1700,1855
+Nursing,Core Matched,4312,NUR205,Emergency Nursing,LEC,1,SS 410 R SS,SS,90,150,91,1,101.1,TU,1400,1559

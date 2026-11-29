@@ -1,0 +1,658 @@
+College,Record_Status,Category,CRN,Subject,Course_Title,Type,Section,Location,Room_Cap,CRN_Cap,Registered,Days,Begin_Time,End_Time
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8108,ACT109E,Scouting and Camping,PRA,B,,,30,27,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8111,ACT109E,Scouting and Camping,PRA,D,,,30,28,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8114,ACT109E,Scouting and Camping,PRA,F,,,30,30,WE,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8107,ACT109E,Scouting and Camping,PRA,A,,,30,30,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8112,ACT109E,Scouting and Camping,PRA,E,,,30,26,WE,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8109,ACT109E,Scouting and Camping,PRA,C,,,30,9,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8020,ACT110E,Acting,PRA,B,,,30,31,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8116,ACT110E,Acting,PRA,E,,,30,29,WE,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8115,ACT110E,Acting,PRA,D,,,30,19,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8021,ACT110E,Acting,PRA,C,,,30,29,MON,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8121,ACT111E,Music,PRA,3,,,30,29,SUN,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8123,ACT111E,Music,PRA,5,,,30,28,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8118,ACT111E,Music,PRA,1,,,30,28,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8119,ACT111E,Music,PRA,2,,,30,30,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8125,ACT111E,Music,PRA,6,,,30,27,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8122,ACT111E,Music,PRA,4,,,30,30,SUN,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),8133,ACT113E,Plastic Arts,PRA,3,,,30,0,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),8128,ACT113E,Plastic Arts,PRA,1,,,30,0,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8130,ACT113E,Plastic Arts,PRA,2,,,30,12,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8136,ACT113E,Plastic Arts,PRA,4,,,30,29,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8142,ACTAE107,Lifetime Sports:Aerobics,PRA,1,,,30,28,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8148,ACTAE107,Lifetime Sports:Aerobics,PRA,4,,,50,47,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8144,ACTAE107,Lifetime Sports:Aerobics,PRA,2,,,30,29,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8145,ACTAE107,Lifetime Sports:Aerobics,PRA,3,,,30,23,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8153,ACTBE106,T eam Sports I :Basketball,PRA,3,,,30,17,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8150,ACTBE106,T eam Sports I :Basketball,PRA,1,,,30,30,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8152,ACTBE106,T eam Sports I :Basketball,PRA,2,,,30,31,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8154,ACTBE106,T eam Sports I :Basketball,PRA,4,,,30,30,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8156,ACTFE107,Lifetime Sports:Fitness,PRA,2,,,30,30,SUN,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8159,ACTFE107,Lifetime Sports:Fitness,PRA,4,,,30,29,WE,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8155,ACTFE107,Lifetime Sports:Fitness,PRA,1,,,30,22,SUN,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8157,ACTFE107,Lifetime Sports:Fitness,PRA,3,,,30,27,WE,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8024,ACTHE105,T eam Sports I :Handball,PRA,A,,,50,50,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8161,ACTHE105,T eam Sports I :Handball,PRA,2,,,30,30,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8025,ACTHE105,T eam Sports I :Handball,PRA,B,,,50,51,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8162,ACTHE105,T eam Sports I :Handball,PRA,3,,,30,14,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8165,ACTHE105,T eam Sports I :Handball,PRA,6,,,30,30,WE,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8164,ACTHE105,T eam Sports I :Handball,PRA,5,,,30,31,WE,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8160,ACTHE105,T eam Sports I :Handball,PRA,1,,,30,30,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8163,ACTHE105,T eam Sports I :Handball,PRA,4,,,30,30,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9162,ACTSE105,T eam Sports I :Soccer,PRA,3,,,30,29,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8023,ACTSE105,T eam Sports I :Soccer,PRA,C,,,50,50,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8022,ACTSE105,T eam Sports I :Soccer,PRA,B,,,50,43,SAT,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1734,ENDO.402,Endodontics 402,PRA,C,LAB8 LB PH,50.0,0,0,MON,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1880,ENDO.502,Endodontics 502,PRA,C,CLB LB PH,999.0,0,0,SUN,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1704,ENDO401,Technology of Endodontics 401,LEC,2,215 TH PH,250.0,0,0,SAT,1700,1750
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1710,ENDO401,Technology of Endodontics 401,PRA,F,LAB8 LB PH,50.0,0,0,WE,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1705,ENDO401,Technology of Endodontics 401,PRA,A,LAB8 LB PH,50.0,0,0,WE,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1707,ENDO401,Technology of Endodontics 401,PRA,C,LAB8 LB PH,50.0,0,0,SAT,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1708,ENDO401,Technology of Endodontics 401,PRA,D,LAB8 LB PH,50.0,0,0,TH,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1711,ENDO401,Technology of Endodontics 401,PRA,G,LAB8 LB PH,50.0,0,0,WE,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),2744,ENDO401,Technology of Endodontics 401,PRA,L,LAB8 LB PH,50.0,0,0,TU,1700,1850
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1713,ENDO401,Technology of Endodontics 401,PRA,I,LAB8 LB PH,50.0,0,0,TU,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1712,ENDO401,Technology of Endodontics 401,PRA,H,LAB8 LB PH,50.0,0,0,SUN,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1706,ENDO401,Technology of Endodontics 401,PRA,B,LAB8 LB PH,50.0,0,0,TH,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1709,ENDO401,Technology of Endodontics 401,PRA,E,LAB8 LB PH,50.0,0,0,SAT,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1746,FPROT402,Fixed Prosthodontics 402,PRA,C,CLB LB PH,999.0,0,0,MON,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1855,FPROT502,Fixed Prosthodontics 502,PRA,C,CLB LB PH,999.0,0,0,TU,1500,1650
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1855,FPROT502,Fixed Prosthodontics 502,PRA,C,CLB LB PH,999.0,0,0,SUN,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4980,ISLAM101E,Islamic culture,LEC,1,ONLINE,,220,215,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4985,ISLAM101E,Islamic culture,LEC,2,ONLINE,,220,222,SAT,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1738,ODIAG402,Oral Diagnosis 402,PRA,C,CLB LB PH,999.0,0,0,SUN,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1884,OMED.502,Oral Medicine 502,PRA,C,CLB LB PH,999.0,0,0,MON,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1750,OPDEN402,Operative Dentistry 402,PRA,C,CLB LB PH,999.0,0,0,SAT,1500,1650
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1863,OPDEN502,Operative Dentistry 502,PRA,C,CLB LB PH,999.0,0,0,SAT,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1863,OPDEN502,Operative Dentistry 502,PRA,C,CLB LB PH,999.0,0,0,WE,1500,1650
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1630,ORAD401,Oral and Maxillofacial Radiolo,LEC,2,216 TH PH,250.0,0,0,SUN,1100,1150
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1638,ORAD401,Oral and Maxillofacial Radiolo,PRA,H,519 LB MC,50.0,0,0,WE,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1639,ORAD401,Oral and Maxillofacial Radiolo,PRA,I,LAB6 LB PH,50.0,0,0,SUN,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1636,ORAD401,Oral and Maxillofacial Radiolo,PRA,F,LAB6 LB PH,50.0,0,0,TH,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),2736,ORAD401,Oral and Maxillofacial Radiolo,PRA,L,LAB6 LB PH,50.0,0,0,MON,1700,1850
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1635,ORAD401,Oral and Maxillofacial Radiolo,PRA,E,516 LB MC,50.0,0,0,WE,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1637,ORAD401,Oral and Maxillofacial Radiolo,PRA,G,LAB6 LB PH,50.0,0,0,SAT,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1633,ORAD401,Oral and Maxillofacial Radiolo,PRA,C,LAB6 LB PH,50.0,0,0,MON,1500,1650
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1634,ORAD401,Oral and Maxillofacial Radiolo,PRA,D,516 LB MC,50.0,0,0,MON,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1631,ORAD401,Oral and Maxillofacial Radiolo,PRA,A,LAB6 LB PH,50.0,0,0,TU,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1640,ORAD401,Oral and Maxillofacial Radiolo,PRA,J,LAB6 LB PH,50.0,0,0,SUN,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1742,ORTHO.402,Orthodontics 402,PRA,C,LAB2 LB PH,50.0,0,0,SAT,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1730,OSURG.402,Oral and Maxillofacial Surgery,PRA,C,CLB LB PH,999.0,0,0,WE,1700,1850
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1875,OSURG.502,Oral and Maxillofacial Surgery,PRA,C,CLB LB PH,999.0,0,0,MON,1100,1250
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1867,PEDO.502,Pediatric Dentistry 502,PRA,C,CLB LB PH,999.0,0,0,WE,1300,1450
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1871,PERIO.502,Periodontics 502,PRA,C,CLB LB PH,999.0,0,0,TU,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),1887,QUACC1E,Quality Control and Clinic Man,LEC,1,416 TH PH,250.0,0,0,MON,1500,1550
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1610,RPROT302,Technology of Removable Prosth,PRA,E,LAB1 LB PH,50.0,0,0,MON,0900,1050
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1609,RPROT302,Technology of Removable Prosth,PRA,D,LAB1 LB PH,50.0,0,0,SAT,1500,1650
+Dentistry,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),1754,RPROT402,Removable Prosthodontics 402,PRA,C,CLB LB PH,999.0,0,0,MON,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),7451,SPORTSE,Sports culture,LEC,3,,,75,66,SAT,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8092,SPORTSE,Sports culture,LEC,E,,,75,75,WE,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),7450,SPORTSE,Sports culture,LEC,2,,,75,58,SAT,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),7873,SPORTSE,Sports culture,LEC,A,,,75,76,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8087,SPORTSE,Sports culture,LEC,C,,,75,50,TU,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),7449,SPORTSE,Sports culture,LEC,1,,,75,67,SAT,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8089,SPORTSE,Sports culture,LEC,D,,,75,52,TU,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8083,SPORTSE,Sports culture,LEC,B,,,75,58,TU,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4406,UARAB101,Arabic Language,LEC,60,ONLINE,,80,76,TH,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4226,UARAB101,Arabic Language,LEC,39,ONLINE,,80,77,SAT,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4238,UARAB101,Arabic Language,LEC,42,ONLINE,,80,76,SAT,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4390,UARAB101,Arabic Language,LEC,57,ONLINE,,80,64,TH,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4414,UARAB101,Arabic Language,LEC,61,ONLINE,,80,62,TH,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4230,UARAB101,Arabic Language,LEC,40,ONLINE,,80,73,SAT,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4233,UARAB101,Arabic Language,LEC,41,ONLINE,,80,78,SAT,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4385,UARAB101,Arabic Language,LEC,56,ONLINE,,80,76,TH,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,9345,UARAB101S,Arabic Language,LEC,B,,,0,15,MON,1800,1950
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5163,UCNI101,Contemporary Nationa& internat,LEC,6,ONLINE,,201,198,TU,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5158,UCNI101,Contemporary Nationa& internat,LEC,2,ONLINE,,200,201,MON,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5160,UCNI101,Contemporary Nationa& internat,LEC,4,ONLINE,,200,199,TU,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5157,UCNI101,Contemporary Nationa& internat,LEC,1,ONLINE,,180,169,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,9367,UCNI101,Contemporary Nationa& internat,LEC,A,,,0,4,TH,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,7679,UCOMP101,Computers Skills,LEC,DEN,,,413,402,TU,1900,2200
+Dentistry,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,8858,UCOMP101,Computers Skills,LEC,DE2,,,400,155,TH,1900,2200
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,8612,UENGL098,English Language Skills,LEC,27,ONLINE,,50,49,SUN,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4690,UENGL098,English Language Skills,LEC,21,ONLINE,,92,90,TH,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4717,UENGL099,English Language Skills,LEC,68,ONLINE,,85,84,MON,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4802,UENGL099,English Language Skills,LEC,92,ONLINE,,80,77,WE,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4700,UENGL099,English Language Skills,LEC,64,ONLINE,,86,87,MON,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4800,UENGL099,English Language Skills,LEC,91,ONLINE,,85,83,WE,0900,1050
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,8423,UHUMN101,Psychology,LEC,16,ONLINE,,180,118,TU,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6697,UHUMN101,Psychology,LEC,22,ONLINE,,185,183,WE,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6696,UHUMN101,Psychology,LEC,21,ONLINE,,190,189,WE,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6693,UHUMN101,Psychology,LEC,18,ONLINE,,191,189,TU,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4749,UHUMN102,Scientific Thinking,LEC,47,ONLINE,,200,193,WE,1500,1650
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4701,UHUMN102,Scientific Thinking,LEC,43,ONLINE,,200,197,TU,1100,1250
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4734,UHUMN102,Scientific Thinking,LEC,46,ONLINE,,200,197,WE,1300,1450
+Dentistry,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4693,UHUMN102,Scientific Thinking,LEC,42,ONLINE,,200,197,MON,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2301,ACT111E,Music,PRA,G,9 LB ACT,50.0,50,7,SAT,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2303,ACT111E,Music,PRA,H,,,60,5,MON,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2175,ACT509E,Scouting and Camping,PRA,A1,2 LB ACT,50.0,50,47,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2171,ACT509E,Scouting and Camping,PRA,A,1 LB ACT,50.0,50,58,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2174,ACT509E,Scouting and Camping,PRA,D,ON LINE,60.0,50,65,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2177,ACT509E,Scouting and Camping,PRA,C1,2 LB ACT,50.0,50,61,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2176,ACT509E,Scouting and Camping,PRA,B1,2 LB ACT,50.0,51,53,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2172,ACT509E,Scouting and Camping,PRA,B,1 LB ACT,50.0,50,53,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2178,ACT509E,Scouting and Camping,PRA,D1,ON LINE,60.0,50,56,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2173,ACT509E,Scouting and Camping,PRA,C,1 LB ACT,50.0,50,67,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2181,ACT510E,Acting,PRA,C,3 LB ACT,50.0,50,57,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2180,ACT510E,Acting,PRA,B,3 LB ACT,50.0,50,59,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2182,ACT510E,Acting,PRA,D,ON LINE,60.0,50,66,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2179,ACT510E,Acting,PRA,A,3 LB ACT,50.0,50,58,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2187,ACT511E,Music,PRA,C1,5 LB ACT,50.0,65,66,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2184,ACT511E,Music,PRA,B,9 LB ACT,50.0,60,57,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2183,ACT511E,Music,PRA,A,9 LB ACT,50.0,65,66,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2185,ACT511E,Music,PRA,C,8 LB ACT,50.0,60,56,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2186,ACT511E,Music,PRA,D,ON LINE,60.0,60,61,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2188,ACT511E,Music,PRA,D1,ON LINE,60.0,60,59,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2191,ACT513E,Plastic Arts,PRA,C,4 LB ACT,50.0,60,61,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2190,ACT513E,Plastic Arts,PRA,B,4 LB ACT,50.0,65,68,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2192,ACT513E,Plastic Arts,PRA,D,ON LINE,60.0,65,59,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2189,ACT513E,Plastic Arts,PRA,A,4 LB ACT,50.0,66,72,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2302,ACTAE107,Lifetime Sports:Aerobics,PRA,F,ON LINE,60.0,50,3,SAT,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2167,ACTAE507,Lifetime Sports:Aerobics,PRA,C,10 LB ACT,50.0,60,59,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2166,ACTAE507,Lifetime Sports:Aerobics,PRA,B,10 LB ACT,50.0,50,67,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2165,ACTAE507,Lifetime Sports:Aerobics,PRA,A,10 LB ACT,50.0,50,58,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2168,ACTAE507,Lifetime Sports:Aerobics,PRA,D,ON LINE,60.0,50,64,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2159,ACTBE506,T eam Sports I :Basketball,PRA,C,14 LB ACT,50.0,60,65,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2158,ACTBE506,T eam Sports I :Basketball,PRA,B,14 LB ACT,50.0,50,56,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2157,ACTBE506,T eam Sports I :Basketball,PRA,A,14 LB ACT,50.0,50,49,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2160,ACTBE506,T eam Sports I :Basketball,PRA,D,ON LINE,60.0,60,63,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2163,ACTFE507,Lifetime Sports:Fitness,PRA,C,11 LB ACT,50.0,60,60,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2161,ACTFE507,Lifetime Sports:Fitness,PRA,A,8 LB ACT,50.0,51,48,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2164,ACTFE507,Lifetime Sports:Fitness,PRA,D,ON LINE,60.0,50,56,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2162,ACTFE507,Lifetime Sports:Fitness,PRA,B,8 LB ACT,50.0,50,51,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2304,ACTHE105,T eam Sports I :Handball,PRA,O,ON LINE,60.0,50,3,MON,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2305,ACTHE105,T eam Sports I :Handball,PRA,P,ON LINE,60.0,50,6,TH,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2151,ACTHE505,T eam Sports I :Handball,PRA,C,6 LB ACT,50.0,75,74,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2150,ACTHE505,T eam Sports I :Handball,PRA,B,13 LB ACT,50.0,50,58,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2149,ACTHE505,T eam Sports I :Handball,PRA,A,13 LB ACT,50.0,50,50,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2152,ACTHE505,T eam Sports I :Handball,PRA,D,ON LINE,60.0,50,1,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2193,ACTHE505,T eam Sports I :Handball,PRA,C1,13 LB ACT,50.0,60,1,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2194,ACTHE505,T eam Sports I :Handball,PRA,D1,ON LINE,60.0,67,0,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2170,ACTKE508,Marshal&Self-defending:Tikuond,PRA,B,11 LB ACT,50.0,50,1,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2169,ACTKE508,Marshal&Self-defending:Tikuond,PRA,A,11 LB ACT,50.0,50,31,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2148,ACTSE505,T eam Sports I :Soccer,PRA,D,ON LINE,60.0,75,62,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2145,ACTSE505,T eam Sports I :Soccer,PRA,A,12 LB ACT,50.0,50,48,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2146,ACTSE505,T eam Sports I :Soccer,PRA,B,12 LB ACT,50.0,50,32,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2147,ACTSE505,T eam Sports I :Soccer,PRA,C,12 LB ACT,50.0,67,4,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2156,ACTVE506,T eam Sports II :Volleyball,PRA,D,11 LB ACT,50.0,60,2,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2153,ACTVE506,T eam Sports II :Volleyball,PRA,A,7 LB ACT,50.0,50,6,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2155,ACTVE506,T eam Sports II :Volleyball,PRA,C,7 LB ACT,50.0,50,14,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),2154,ACTVE506,T eam Sports II :Volleyball,PRA,B,7 LB ACT,50.0,50,7,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2333,ANAT.202,Human Anatomy IV,LEC,1,,,8,0,SAT,1100,1250
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2332,ANAT101,Human Anatomy I,LEC,1,,,2,1,SAT,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2407,ANAT102,Human Anatomy II,LEC,1,,,5,0,SAT,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9191,ANAT201,Human Anatomy III,LEC,1,,,5,1,TH,0900,1055
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2095,ANETHE,Anesthesia Postoperative Criti,LEC,1,,,100,1,SAT,1600,1640
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),9686,BIOC101,Medical Biochemistry I,LEC,1,,,1,0,TH,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2408,BIOC102,Medical Biochemistry II,LEC,1,,,5,0,TU,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8766,BIOC202,Medical Biochemistry IV,LEC,1,,,10,1,WE,1300,1350
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2109,CL.IMGE,Clinical Imaging Guidelines,LEC,1,,,100,0,TU,1600,1725
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2344,CMED401,Community Medicine,LEC,1,OFFICE,10.0,2,0,SAT,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4128,ENGL.102,English Language II,LEC,203,ONLINE,,85,90,WE,1500,1650
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4133,ENGL.102,English Language II,LEC,204,ONLINE,,85,90,MON,1500,1650
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4049,ENGL.102,English Language II,LEC,194,ONLINE,,85,88,MON,1500,1650
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4788,ENGL099,English Language,LEC,84,ONLINE,,75,73,MON,0900,1150
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4469,ENGL101,English Language I,LEC,157,ONLINE,,90,96,TH,0900,1150
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4457,ENGL101,English Language I,LEC,153,ONLINE,,90,95,WE,1500,1750
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4086,ENGL102,English Language II,LEC,198,ONLINE,,15,5,TU,0900,1150
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4357,ENGL201,English Language III,LEC,244,ONLINE,,30,4,WE,1500,1750
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4192,ENGL201,English Language III,LEC,240,ONLINE,,80,80,MON,1200,1450
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4186,ENGL201,English Language III,LEC,239,ONLINE,,60,60,WE,1200,1450
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4765,ENGL201,English Language III,LEC,253,ONLINE,,80,80,TH,1200,1450
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4758,ENGL201,English Language III,LEC,250,ONLINE,,80,80,TH,0900,1150
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4755,ENGL201,English Language III,LEC,249,ONLINE,,80,80,TH,0900,1150
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4134,ENGL201,English Language III,LEC,234,ONLINE,,80,81,MON,1500,1750
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4772,ENGL201,English Language III,LEC,254,ONLINE,,80,80,TH,1200,1450
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4217,ENGL201,English Language III,LEC,242,ONLINE,,80,80,MON,1200,1450
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4340,ENGL201,English Language III,LEC,243,ONLINE,,60,58,WE,1500,1750
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2345,FMT401,Forensic Medicine & Toxicology,LEC,1,OFFICE,10.0,1,0,SAT,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2351,GER602,Geriatric Medicine,LEC,1,,,1,0,TH,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2346,GMED302,General Medicine,LEC,1,OFFICE,10.0,1,0,SAT,1100,1150
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2356,GMED401,General Medicine,LEC,1,,,10,1,SAT,1130,1155
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2352,GMED501,General Medicine,LEC,1,OFFICE,10.0,4,0,MON,1000,1150
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2393,GMED502,General Medicine,LEC,1,OFFICE,10.0,4,0,TU,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2353,GMED601,General Medicine,LEC,1,OFFICE,10.0,3,0,WE,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2394,GMED602,General Medicine,LEC,1,,,4,0,TH,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2108,GSUR.501,General Surgery,LEC,1,,,100,16,TU,1430,1555
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2387,GSUR302CS,General Surgery ( Clinical Ski,LEC,2,,,0,1,TH,0900,0905
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2343,GSUR302CS,General Surgery ( Clinical Ski,LEC,1,,,20,3,SAT,1400,1450
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9068,GSUR501,General Surgery,LEC,1,,,1,1,TH,1430,1555
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2122,GSUR601,General Surgery,LEC,1,,,100,17,WE,1400,1425
+Medicine,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),2391,GSUR602,General Surgery,LEC,6,OFFICE,10.0,0,0,TH,0940,0945
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2349,GYNO402,Gynacology & Obstetrics,LEC,1,OFFICE,10.0,3,0,SUN,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2350,GYNO501,Gynacology & Obstetrics,LEC,1,OFFICE,10.0,3,0,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2414,HECE,Health Economics,LEC,1,,,0,0,TU,1415,1455
+Medicine,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),2365,HIM201,Haemopoietic System & Immunity,LEC,6,,,0,0,TH,0900,0905
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2096,HMEDE,History of Medicine,LEC,1,,,100,0,SAT,1645,1725
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2103,HMGEXXX,Hospital Management,LEC,1,,,100,3,TU,1645,1725
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2334,HPHY102,Physiology II,LEC,1,,,2,1,SUN,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2335,HPHY202,Physiology IV,LEC,1,,,8,1,SUN,1100,1250
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2336,HSTL101,Histology I,LEC,1,,,3,0,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2337,HSTL102,Histology II,LEC,1,,,3,0,MON,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2338,HSTL201,Histology III,LEC,1,,,3,2,MON,1100,1150
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2339,HSTL202,Histology IV,LEC,1,,,8,0,MON,1200,1250
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,9428,HUM101M,Medical Psychiatery,LEC,1,,,5,1,WE,1515,1655
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4790,HUMAN102,Scientific Thinking and Eviden,LEC,36,ONLINE,,100,101,SAT,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4792,HUMAN102,Scientific Thinking and Eviden,LEC,37,ONLINE,,170,163,SAT,1500,1650
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2088,IMED401,Internal Medicine,LEC,1,,,100,11,SAT,1130,1250
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9201,IMED401,Internal Medicine,LEC,2,,,0,1,TH,0900,0915
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2110,IMED501,Internal Medicine,LEC,1,,,100,10,WE,1130,1230
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2127,IMED602,Internal Medicine,LEC,1,,,100,11,MON,1130,1255
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2400,IMED602,Internal Medicine,LEC,6,,,0,0,TH,0900,0905
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2403,IMED602CS,Case Studies - Medicine,LEC,6,,,10,1,TH,0940,0945
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2124,IMED602CS,Case Studies - Medicine,LEC,1,,,10,10,SAT,1130,1255
+Medicine,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),2402,INCEXXX,Infection Control,LEC,6,,,10,0,TH,0950,0955
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2412,LAB401,Immunohematology,LEC,1,OFFICE,10.0,100,0,TU,1530,1655
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2363,LDSE,Leadership skills,LEC,1,OFFICE,10.0,50,65,TH,0700,0715
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2360,METH201,Basic Medical Ethics,LEC,1,,,10,3,SUN,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2089,METH401,Medical Ethics,LEC,1,,,100,0,SAT,1300,1355
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2089,METH401,Medical Ethics,LEC,1,,,100,0,MON,1130,1255
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2357,MICB301,Bacteriology and Immunology I,LEC,1,,,10,0,,,
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2358,MICB302,Bacteriology and Immunology II,LEC,1,,,10,1,,,
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2094,OPTH401,Ophthalmology,LEC,1,,,100,3,MON,1600,1725
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2102,OPTH402,Ophthalmology,LEC,1,,,100,3,WE,1300,1425
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9019,OPTH402,Ophthalmology,LEC,2,,,0,1,TH,0900,0920
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2348,PAED401,Pediatrics,LEC,1,,,2,0,SAT,1300,1350
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9426,PAED402,Pediatrics,LEC,1,,,5,1,WE,1430,1510
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9432,PARA301,Parasitology I,LEC,1,,,5,1,TH,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2342,PARA302,Parasitology II,LEC,1,,,4,0,SAT,1300,1350
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9429,PATH301,Pathology I,LEC,1,,,5,1,TH,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2340,PATH302,Pathology II,LEC,1,,,4,1,SAT,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2395,PCD100-1,Professional and Clinical deve,PRA,6,,,10,0,TH,1000,1005
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2038,PCD100-1,Professional and Clinical deve,PRA,1,,,30,0,WE,1100,1255
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2417,PCD102,Professional and Clinical deve,PRA,2,,,5,20,TH,0800,0850
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2037,PCD102,Professional and Clinical deve,PRA,A,,,180,101,TU,1300,1450
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2296,PCD102,Professional and Clinical deve,PRA,B,,,60,42,WE,1100,1250
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3108,PCD200-1,Professional &Clinical Dev.,PRA,A,,,50,9,MON,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3107,PCD202,Professional And Clinical Deve,LEC,B,,,70,52,MON,1100,1250
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3106,PCD202,Professional And Clinical Deve,LEC,A,,,70,65,MON,0900,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8946,PCD202,Professional And Clinical Deve,LEC,1,,,1,5,TH,0900,0920
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3105,PCD300,Professional &Clinical Dev.,PRA,A,,,50,42,WE,1700,1750
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3101,PCD301,Professional and Clinical deve,PRA,G,,,80,80,TH,1300,1350
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3103,PCD301,Professional and Clinical deve,PRA,I,,,80,80,TH,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3104,PCD301,Professional and Clinical deve,PRA,J,,,80,80,TH,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3100,PCD301,Professional and Clinical deve,PRA,F,,,80,80,WE,0900,0950
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3095,PCD301,Professional and Clinical deve,PRA,A,,,100,100,WE,1700,1750
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3098,PCD301,Professional and Clinical deve,PRA,D,,,100,89,WE,1600,1650
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3097,PCD301,Professional and Clinical deve,PRA,C,,,100,92,WE,1500,1550
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3099,PCD301,Professional and Clinical deve,PRA,E,,,100,94,WE,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3102,PCD301,Professional and Clinical deve,PRA,H,,,80,80,TH,1400,1450
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3096,PCD301,Professional and Clinical deve,PRA,B,,,100,95,WE,1800,1850
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2106,PED501,Pediatrics I & II,LEC,1,,,100,3,WE,1430,1510
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2106,PED501,Pediatrics I & II,LEC,1,,,100,3,TU,1130,1255
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2115,PED502,Pediatric III & IV,LEC,1,,,100,3,WE,1300,1345
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2115,PED502,Pediatric III & IV,LEC,1,,,100,3,TH,1515,1555
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2341,PHRM.302,Pharmacology II,LEC,1,,,4,1,SAT,1100,1250
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2116,PSYC502,Psychiatry,LEC,1,,,100,2,WE,1430,1555
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2362,PTSE,Presentation and Teaching skil,LEC,1,,,0,0,MON,1615,1655
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2104,R.METHE,Research Methodology,LEC,1,,,100,0,WE,1600,1640
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2364,SCWE,Scientific writing,LEC,1,,,0,0,WE,1615,1655
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2118,SMED.601,Chest & Cardiology & Neurology,LEC,1,,,100,16,SUN,1300,1425
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2125,SMED.602,Skin and STD Clinical Patholog,LEC,1,,,100,12,SAT,1300,1340
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2125,SMED.602,Skin and STD Clinical Patholog,LEC,1,,,100,12,SAT,1500,1655
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2390,SMED.602,Skin and STD Clinical Patholog,LEC,6,,,0,1,TH,0930,0935
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2125,SMED.602,Skin and STD Clinical Patholog,LEC,1,,,100,12,SAT,1345,1425
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2411,SMED602,Special Medicine,LEC,6,,,10,0,TH,1800,1805
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2413,SPIE,Sports Injuries,LEC,1,,,0,0,MON,1530,1610
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2045,SPN E,Sport nutrition,LEC,1,219A TH SS,250.0,0,0,TU,1700,1750
+Medicine,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),2378,SPNE,Sport nutrition and weight man,LEC,6,,,0,0,TH,1120,1125
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2120,SSUR.601,Orthopedics,LEC,1,,,100,15,SUN,1605,1725
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2126,SSUR.602,Cardiothoracic & Neurosurgery,LEC,1,,,100,9,MON,1500,1555
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2126,SSUR.602,Cardiothoracic & Neurosurgery,LEC,1,,,100,9,SAT,1430,1455
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9021,SSUR.602,Cardiothoracic & Neurosurgery,LEC,2,,,0,2,TH,0900,0920
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2355,SSUR602,Special Surgery,LEC,1,,,5,1,TH,1000,1050
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9088,SUR601CS,Case Study Surgery,LEC,2,,,0,3,TH,0900,0920
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2123,SUR601CS,Case Study Surgery,LEC,1,,,100,14,WE,1430,1555
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9090,SUR602CS,Case Study Surgery,LEC,2,,,0,2,TH,0900,0920
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2129,SUR602CS,Case Study Surgery,LEC,1,,,100,10,MON,1430,1455
+Medicine,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,2097,TOX402,Clinical Toxicology,LEC,1,,,100,5,SUN,1130,1255
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8824,ACTAE107,Lifetime Sports:Aerobics,PRA,B,,,75,76,TH,1500,1650
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9476,ACTAE107,Lifetime Sports:Aerobics,PRA,AA,,,60,22,TH,1300,1450
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8827,ACTFE107,Lifetime Sports:Fitness,PRA,B,,,75,75,SUN,1500,1650
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9475,ACTKE108,Marshal&Self-defending:Tikuond,PRA,2,,,20,20,SAT,1500,1650
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9474,ACTKE108,Marshal&Self-defending:Tikuond,PRA,1,,,20,20,SAT,1300,1450
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9096,ACTSE105,T eam Sports I :Soccer,PRA,2,,,75,75,SAT,1300,1450
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9094,ACTSE105,T eam Sports I :Soccer,PRA,1,,,75,70,TH,1100,1250
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8775,ACTVE106,T eam Sports II :Volleyball,PRA,B,,,75,75,SAT,1300,1450
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8776,ACTVE106,T eam Sports II :Volleyball,PRA,C,,,75,69,SAT,1500,1650
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8777,ACTVE106,T eam Sports II :Volleyball,PRA,D,,,75,75,TH,1100,1250
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8169,ACTVE106,T eam Sports II :Volleyball,PRA,1,,,75,75,TH,1100,1250
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4074,ARAB101,Arabic Language,LEC,23,ONLINE,,93,93,MON,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4194,ARAB101,Arabic Language,LEC,35,ONLINE,,94,94,TH,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4066,ARAB101,Arabic Language,LEC,22,ONLINE,,93,93,MON,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4200,ARAB101,Arabic Language,LEC,36,ONLINE,,93,93,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4190,ARAB101,Arabic Language,LEC,34,ONLINE,,93,92,TH,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,8208,COMP101,Introduction to Computers,LEC,NU2,,,450,449,TU,1900,2200
+Nursing,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,7657,COMP101,Introduction to Computers,LEC,NUR,,,450,421,MON,1900,2200
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,8672,ENGL098,English Language,LEC,30,ONLINE,,91,91,MON,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4623,ENGL098,English Language,LEC,10,ONLINE,,90,88,TU,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,8821,ENGL098,English Language,LEC,34,ONLINE,,90,90,TU,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4632,ENGL098,English Language,LEC,11,ONLINE,,90,88,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4569,ENGL098,English Language,LEC,2,ONLINE,,90,89,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4566,ENGL098,English Language,LEC,1,ONLINE,,90,89,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4799,ENGL099,English Language,LEC,90,ONLINE,,75,76,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4565,ENGL099,English Language,LEC,44,ONLINE,,40,57,SAT,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4556,ENGL099,English Language,LEC,40,ONLINE,,83,82,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4560,ENGL099,English Language,LEC,41,ONLINE,,83,82,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3924,ENGL101,English Language I,LEC,103,ONLINE,,70,56,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4474,ENGL101,English Language I,LEC,163,ONLINE,,85,83,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4426,ENGL101,English Language I,LEC,144,ONLINE,,30,30,WE,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3938,ENGL101,English Language I,LEC,104,ONLINE,,80,71,SAT,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3915,ENGL102,English Language II,LEC,180,ONLINE,,60,43,SAT,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3929,ENGL102,English Language II,LEC,181,ONLINE,,90,90,SAT,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4165,ENGL102,English Language II,LEC,208,ONLINE,,92,93,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4157,ENGL102,English Language II,LEC,207,ONLINE,,92,92,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4084,ENGL201,English Language III,LEC,232,ONLINE,,60,46,TU,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4775,ENGL201,English Language III,LEC,256,ONLINE,,87,87,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4152,ENGL201,English Language III,LEC,236,ONLINE,,80,80,WE,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6700,HUMN101,Behavior Psychology,LEC,24,ONLINE,,230,233,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6672,HUMN101,Behavior Psychology,LEC,4,ONLINE,,220,220,SAT,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6670,HUMN101,Behavior Psychology,LEC,2,ONLINE,,220,216,SAT,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6699,HUMN101,Behavior Psychology,LEC,23,ONLINE,,230,228,TH,0900,1150
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4435,HUMN102,Scientific Thinking,LEC,15,ONLINE,,110,119,MON,1500,1750
+Nursing,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4468,HUMN102,Scientific Thinking,LEC,19,ONLINE,,150,128,TH,1200,1450
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3856,NUR201P,Clinical practice Medical Surg,PRA,A,,,311,311,SAT,0900,1459
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,4403,NUR201P,Clinical practice Medical Surg,PRA,B,,,310,300,WE,0900,1459
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9211,NUR203,Nursing concept,LEC,0,,,1,1,TU,0900,1059
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3968,NUR204P,Clinical practice Medical Surg,PRA,A,,,400,46,SUN,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,4197,NUR301P,Clinical practice Medical Surg,PRA,B,,,200,246,MON,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3872,NUR301P,Clinical practice Medical Surg,PRA,A,,,250,203,SAT,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3866,NUR304P,Clinical practice Maternity &,PRA,A,,,100,52,SAT,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3973,NUR305P,Clinical Practice Pediatric Nu,PRA,A,,,100,52,SUN,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3949,NUR401P,Clinical practice Community he,PRA,A,,,106,105,SUN,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,4420,NUR401P,Clinical practice Community he,PRA,B,,,106,106,WE,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9369,NUR401P,Clinical practice Community he,PRA,3,,,2,2,TH,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3954,NUR402P,Clinical practice Psych. Nursi,PRA,A,,,107,107,SUN,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,4425,NUR402P,Clinical practice Psych. Nursi,PRA,B,,,106,104,WE,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9364,NUR402P,Clinical practice Psych. Nursi,PRA,3,,,1,1,TH,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,3937,NUR404P,Clinical practice Nursing lead,PRA,A,451 R MC,36.0,101,100,SUN,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,4430,NUR404P,Clinical practice Nursing lead,PRA,B,,,101,101,WE,0900,1759
+Nursing,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9477,SPORTSE,Sports culture,LEC,AA,,,1,1,WE,1300,1450
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5521,BIOC311,Biochemistry II,PRA,H,202 LB SS,55.0,0,0,SAT,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5609,BIOC421,Clinical Biochemistry,PRA,B,202 LB SS,55.0,5,0,TH,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5580,BIOC421,Clinical Biochemistry,PRA,G,202 LB SS,55.0,0,0,TU,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,9486,COMP101,Introduction to Computers,LEC,PHC,,,5,2,MON,1900,2200
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5513,CPC802,Management of Endocrine and R,LEC,L1,104 LB PH,55.0,0,0,TU,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5511,CPC802,Management of Endocrine and R,PRA,A,306 R SS,90.0,0,0,MON,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5618,CPC805,Clinical Research &Pharmacovig,LEC,L1,104 LB PH,55.0,0,0,TH,1100,1155
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5613,CPC805,Clinical Research &Pharmacovig,PRA,A,104 LB PH,55.0,5,0,WE,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4487,EN101,English Language,LEC,159,ONLINE,,82,83,TH,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4051,EN101,English Language,LEC,117,ONLINE,,80,69,SUN,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3958,EN101,English Language,LEC,107,ONLINE,,80,78,SAT,1500,1650
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4046,EN101,English Language,LEC,116,ONLINE,,80,79,SUN,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4640,ENGL099,English Language,LEC,49,ONLINE,,60,59,SAT,1500,1650
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4628,ENGL099,English Language,LEC,48,ONLINE,,80,78,SAT,1500,1650
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4810,ENGL099,English Language,LEC,94,ONLINE,,34,36,TH,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4653,ENGL099,English Language,LEC,53,ONLINE,,80,78,SUN,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4650,ENGL099,English Language,LEC,52,ONLINE,,80,79,SUN,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4806,ENGL099,English Language,LEC,93,ONLINE,,50,60,TH,0900,1050
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5171,HU101,Human Rights & Fighting Corrup,LEC,1,ONLINE,,196,192,MON,1500,1550
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5172,HU101,Human Rights & Fighting Corrup,LEC,2,ONLINE,,188,184,MON,1600,1650
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5175,HU101,Human Rights & Fighting Corrup,LEC,5,ONLINE,,165,159,TU,1500,1550
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5174,HU101,Human Rights & Fighting Corrup,LEC,4,ONLINE,,150,49,TU,1400,1450
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5176,HU101,Human Rights & Fighting Corrup,LEC,6,ONLINE,,150,104,TU,1600,1650
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,5173,HU101,Human Rights & Fighting Corrup,LEC,3,ONLINE,,170,164,TU,1300,1350
+Pharmacy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6596,HU402,Psychology,LEC,31,ONLINE,,150,90,WE,1500,1550
+Pharmacy,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,8283,IT101,Information Technology,LEC,PH2,,,450,431,MON,1900,2200
+Pharmacy,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,7674,IT101,Information Technology,LEC,PHA,,,450,407,SUN,1900,2200
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6630,MICR211,Micribiology & Immunology,LEC,L2,318A TH SS,250.0,20,0,TU,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5661,MICR211,Micribiology & Immunology,LEC,L1,319 TH SS,250.0,20,0,TU,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5694,MICR211,Micribiology & Immunology,PRA,A,130 LB PH,55.0,5,0,TH,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5700,MICR211,Micribiology & Immunology,PRA,C,129 LB PH,55.0,5,0,TH,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5704,MICR211,Micribiology & Immunology,PRA,J,130 LB PH,55.0,0,0,TH,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5681,MICR211,Micribiology & Immunology,PRA,D,130 LB PH,55.0,5,0,WE,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5689,MICR211,Micribiology & Immunology,PRA,E,129 LB PH,55.0,5,0,TH,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5671,MICR211,Micribiology & Immunology,PRA,F,130 LB PH,55.0,1,0,TU,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5691,MICR211,Micribiology & Immunology,PRA,I,130 LB PH,55.0,2,0,TH,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5656,MICR211,Micribiology & Immunology,PRA,B,130 LB PH,55.0,5,0,TU,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5686,MICR211,Micribiology & Immunology,PRA,G,130 LB PH,55.0,5,0,WE,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9443,MICR311,Pharmaceutical Microbiology,LEC,L,,,1,1,TU,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9444,MICR311,Pharmaceutical Microbiology,PRA,A,,,1,1,WE,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5728,NPC402,Communication Skills,LEC,L1,308 R SS,90.0,0,0,SAT,1300,1355
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5736,NPC603,Pharmaceutical Legislations& P,LEC,L1,104 LB PH,55.0,0,0,SUN,1300,1355
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5574,PA101,Pharmaceutical Analytical Chem,PRA,M,330 LB PH,55.0,0,0,MON,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5778,PAC101,Pharmaceutical Analytical Chem,PRA,O,330 LB PH,55.0,0,0,TH,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),9489,PAC202,Instrumental Analysis,PRA,C,,,20,0,SUN,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),8336,PATH321,Pathophysiology,LEC,L1,319 TH SS,250.0,0,0,SAT,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5730,PG101,Pharmacognosy I,PRA,M,329 LB PH,55.0,0,0,SAT,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5806,PG202,Pharmacognosy II,PRA,C,229 LB PH,55.0,0,0,TH,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6351,PGC101,Pharmacognosy I,PRA,O,229 LB PH,55.0,0,0,TU,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5943,PHCG212,Pharmacognosy III,LEC,L2,320 TH SS,250.0,20,0,WE,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5910,PHCG212,Pharmacognosy III,LEC,L1,320 TH SS,250.0,20,0,TU,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5951,PHCG212,Pharmacognosy III,PRA,F,201 LB SS,55.0,1,0,TH,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5957,PHCG212,Pharmacognosy III,PRA,I,201 LB SS,55.0,5,0,TH,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5895,PHCG212,Pharmacognosy III,PRA,G,329 LB PH,55.0,5,0,TU,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5905,PHCG212,Pharmacognosy III,PRA,J,201 LB SS,55.0,0,0,TU,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5936,PHCG212,Pharmacognosy III,PRA,B,201 LB SS,55.0,5,0,WE,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5947,PHCG212,Pharmacognosy III,PRA,D,329 LB PH,55.0,5,0,TH,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5924,PHCG212,Pharmacognosy III,PRA,C,329 LB PH,55.0,5,0,WE,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5930,PHCG212,Pharmacognosy III,PRA,E,201 LB SS,55.0,5,0,WE,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),5918,PHCG212,Pharmacognosy III,PRA,A,201 LB SS,55.0,5,0,TU,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6071,PHCG321,Phytochemistry I,PRA,E,201 LB SS,55.0,5,0,SUN,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6079,PHCG321,Phytochemistry I,PRA,H,201 LB SS,55.0,0,0,MON,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6082,PHCG322.,Phytochemistry II,LEC,L1,308 R SS,90.0,10,0,SAT,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6087,PHCG322.,Phytochemistry II,PRA,A,201 LB SS,55.0,5,0,SUN,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5797,PHCG323,Chromatography & Separation Te,LEC,L2,318A TH SS,250.0,20,0,MON,1200,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5809,PHCG323,Chromatography & Separation Te,PRA,G,201 LB SS,55.0,5,0,MON,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6341,PHCG323,Chromatography & Separation Te,PRA,E,229 LB PH,55.0,5,0,SAT,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5791,PHCG323,Chromatography & Separation Te,PRA,D,229 LB PH,55.0,5,0,SUN,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5784,PHCG323,Chromatography & Separation Te,PRA,H,229 LB PH,55.0,0,0,SUN,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5782,PHCG323,Chromatography & Separation Te,PRA,C,329 LB PH,55.0,5,0,SUN,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5788,PHCG323,Chromatography & Separation Te,PRA,B,329 LB PH,55.0,5,0,SUN,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5802,PHCG323,Chromatography & Separation Te,PRA,F,229 LB PH,55.0,5,0,MON,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5859,PHCG323.,Chromatography & Separation Te,LEC,L1,320 TH SS,250.0,20,0,MON,1600,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5850,PHCG323.,Chromatography & Separation Te,PRA,F,229 LB PH,55.0,5,0,MON,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5835,PHCG323.,Chromatography & Separation Te,PRA,H,229 LB PH,55.0,0,0,SUN,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5821,PHCG323.,Chromatography & Separation Te,PRA,E,229 LB PH,55.0,5,0,SAT,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5831,PHCG323.,Chromatography & Separation Te,PRA,C,329 LB PH,55.0,5,0,SUN,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5828,PHCG323.,Chromatography & Separation Te,PRA,A,229 LB PH,55.0,5,0,SAT,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5839,PHCG323.,Chromatography & Separation Te,PRA,B,329 LB PH,55.0,5,0,SUN,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5843,PHCG323.,Chromatography & Separation Te,PRA,D,229 LB PH,55.0,5,0,SUN,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6100,PHCM221,Pharmaceutical Analytical Chem,LEC,L2,318A TH SS,250.0,20,0,WE,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6112,PHCM221,Pharmaceutical Analytical Chem,PRA,C,101 LB SS,55.0,5,0,WE,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6122,PHCM221,Pharmaceutical Analytical Chem,PRA,I,330 LB PH,55.0,5,0,TH,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6095,PHCM221,Pharmaceutical Analytical Chem,PRA,G,330 LB PH,55.0,5,0,TU,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6091,PHCM221,Pharmaceutical Analytical Chem,PRA,E,101 LB SS,55.0,5,0,TU,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6097,PHCM221,Pharmaceutical Analytical Chem,PRA,J,101 LB SS,55.0,0,0,TU,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6094,PHCM221,Pharmaceutical Analytical Chem,PRA,F,330 LB PH,55.0,5,0,TU,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6101,PHCM221,Pharmaceutical Analytical Chem,PRA,A,330 LB PH,55.0,5,0,WE,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6118,PHCM221,Pharmaceutical Analytical Chem,PRA,B,101 LB SS,55.0,5,0,TH,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6133,PHCM222,Instrumental & Applied Analysi,PRA,C,330 LB PH,55.0,0,0,SUN,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6131,PHCM222,Instrumental & Applied Analysi,PRA,A,330 LB PH,55.0,0,0,SUN,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6150,PHCM332,Pharmaceutical & Medicinal Che,LEC,L1,104 LB PH,55.0,0,0,WE,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6143,PHCM332,Pharmaceutical & Medicinal Che,PRA,A,102 LB SS,55.0,0,0,SUN,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6175,PHCM431.,Pharmaceutical Chemistry II,LEC,L2,318A TH SS,250.0,20,0,TU,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6189,PHCM431.,Pharmaceutical Chemistry II,PRA,F,102 LB SS,55.0,5,0,TH,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6186,PHCM431.,Pharmaceutical Chemistry II,PRA,E,102 LB SS,55.0,5,0,TH,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6181,PHCM431.,Pharmaceutical Chemistry II,PRA,C,102 LB SS,55.0,5,0,WE,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6185,PHCM431.,Pharmaceutical Chemistry II,PRA,G,102 LB SS,55.0,0,0,WE,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6179,PHCM431.,Pharmaceutical Chemistry II,PRA,D,102 LB SS,55.0,5,0,WE,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6201,PHCM521,Chemical Quality Control pf Dr,LEC,L1,320 TH SS,250.0,20,0,SAT,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6206,PHCM521,Chemical Quality Control pf Dr,LEC,L2,319 TH SS,250.0,20,0,SAT,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6211,PHCM521,Chemical Quality Control pf Dr,PRA,A,330 LB PH,55.0,5,0,SUN,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6216,PHCM521,Chemical Quality Control pf Dr,PRA,E,330 LB PH,55.0,5,0,MON,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6208,PHCM521,Chemical Quality Control pf Dr,PRA,F,330 LB PH,55.0,0,0,SUN,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6207,PHCM521,Chemical Quality Control pf Dr,PRA,C,330 LB PH,55.0,5,0,SAT,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6214,PHCM521,Chemical Quality Control pf Dr,PRA,B,101 LB SS,55.0,5,0,MON,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6204,PHCM521,Chemical Quality Control pf Dr,PRA,D,330 LB PH,55.0,5,0,SAT,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6231,PHCM522,Chemical Quality Control of Dr,PRA,F,330 LB PH,55.0,0,0,SUN,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6276,PHCM522,Chemical Quality Control of Dr,PRA,B,101 LB SS,55.0,5,0,MON,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6274,PHCM522,Chemical Quality Control of Dr,PRA,A,330 LB PH,55.0,5,0,SUN,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6292,PHCM531,Drug Design & Modeling,LEC,L2,319 TH SS,250.0,20,0,MON,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6295,PHCM531,Drug Design & Modeling,PRA,F,104 LB PH,55.0,0,0,MON,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6283,PHCM531,Drug Design & Modeling,PRA,E,104 LB PH,55.0,5,0,SAT,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6290,PHCM531,Drug Design & Modeling,PRA,D,104 LB PH,55.0,5,0,SUN,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9366,PHCT211,Physical Pharmacy & Pharmaceut,LEC,L,,,2,2,WE,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9366,PHCT211,Physical Pharmacy & Pharmaceut,LEC,L,,,2,2,TU,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9368,PHCT211,Physical Pharmacy & Pharmaceut,PRA,A,,,2,2,SUN,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9368,PHCT211,Physical Pharmacy & Pharmaceut,PRA,A,,,2,2,TH,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6330,PHCT541.,Community Pharmacy & Pharmacy,LEC,L2,318A TH SS,250.0,20,0,SUN,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6332,PHCT541.,Community Pharmacy & Pharmacy,PRA,D,308 R SS,90.0,5,0,MON,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6333,PHCT541.,Community Pharmacy & Pharmacy,PRA,F,306 R SS,90.0,0,0,MON,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6063,PHID411.,Industrial Pharmacy I,PRA,G,307 R SS,90.0,0,0,TH,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6002,PHID411.,Industrial Pharmacy I,PRA,F,306 R SS,90.0,5,0,WE,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6001,PHID411.,Industrial Pharmacy I,PRA,E,129 LB PH,55.0,5,0,WE,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6000,PHID411.,Industrial Pharmacy I,PRA,C,104 LB PH,55.0,1,0,WE,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6093,PHID412,Industrial Pharmacy I,PRA,G,307 R SS,90.0,0,0,TH,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6116,PHID511,Industrial Pharmacy II,PRA,F,306 R SS,90.0,0,0,SAT,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6126,PHID511,Industrial Pharmacy II,PRA,B,129 LB PH,55.0,1,0,SUN,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6129,PHID511,Industrial Pharmacy II,PRA,E,330 LB PH,55.0,1,0,MON,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6152,PHID511.,Industrial Pharmacy II,LEC,L2,320 TH SS,250.0,10,0,SAT,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6134,PHID511.,Industrial Pharmacy II,LEC,L1,321 TH SS,250.0,10,0,SAT,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6170,PHID511.,Industrial Pharmacy II,PRA,E,330 LB PH,55.0,1,0,MON,1100,1255
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6163,PHID511.,Industrial Pharmacy II,PRA,B,129 LB PH,55.0,1,0,SUN,0900,1055
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6147,PHID511.,Industrial Pharmacy II,PRA,F,306 R SS,90.0,0,0,SAT,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6142,PHID511.,Industrial Pharmacy II,PRA,D,130 LB PH,55.0,1,0,SAT,1700,1855
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6174,PHID511.,Industrial Pharmacy II,PRA,A,307 R SS,90.0,1,0,MON,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6158,PHID511.,Industrial Pharmacy II,PRA,C,306 R SS,90.0,1,0,SUN,1300,1455
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6180,PHID521,Pharmaceutical Quality Control,LEC,L1,306 R SS,90.0,0,0,SAT,1500,1655
+Pharmacy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),6184,PHID521,Pharmaceutical Quality Control,PRA,A,104 LB PH,55.0,0,0,TU,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6212,PHLG411.,Pharmacology II,PRA,C,401 LB SS,50.0,5,0,TU,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6224,PHLG411.,Pharmacology II,PRA,G,401 LB SS,50.0,0,0,TU,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6220,PHLG411.,Pharmacology II,PRA,F,401 LB SS,50.0,5,0,TU,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6236,PHLG411.,Pharmacology II,PRA,E,401 LB SS,50.0,5,0,TH,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6232,PHLG411.,Pharmacology II,PRA,A,401 LB SS,50.0,5,0,WE,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6241,PHLG531,Toxicology & Forensic Chemistr,PRA,F,401 LB SS,50.0,0,0,SAT,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6267,PHLG533,Applied Therapeutics,LEC,L1,318A TH SS,250.0,20,0,MON,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6263,PHLG533,Applied Therapeutics,PRA,F,306 R SS,90.0,0,0,SAT,1100,1255
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6264,PHLG533,Applied Therapeutics,PRA,E,307 R SS,90.0,5,0,SAT,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6265,PHLG533,Applied Therapeutics,PRA,A,307 R SS,90.0,5,0,SUN,1300,1455
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6266,PHLG533,Applied Therapeutics,PRA,B,308 R SS,90.0,5,0,SUN,1500,1655
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6268,PHLG533,Applied Therapeutics,PRA,C,307 R SS,90.0,1,0,MON,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),8765,PI003,Industrial Pharmacy III,LEC,LF,430 LB PH,55.0,0,0,SUN,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5917,PO101,Basic Pharmaceutical Organic C,PRA,M,230 LB PH,55.0,0,0,SUN,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),6167,PO202,Pharmaceutical Organic Chemist,PRA,C,,,0,0,SAT,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),5941,POC101,Pharmaceutical Organic Chemist,PRA,O,102 LB SS,55.0,0,0,MON,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),9167,PT010,Advanced Drug Delivery Systems,LEC,LF1,308 R SS,90.0,0,0,MON,1700,1855
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),9071,PT505,Pharmaceutics III,LEC,LF,321 TH SS,250.0,1,0,MON,0900,1055
+Pharmacy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),8823,PTC607,Biopharmaceutics& Pharmacokine,PRA,B,104 LB PH,55.0,5,0,SAT,1700,1855
+Physical Therapy,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8769,ACTFE107,Lifetime Sports:Fitness,PRA,A,,,50,33,SUN,1500,1650
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),7797,ANAT111PT,Human Anatomy I,LEC,2O,,,0,0,WE,1500,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),7814,ANAT111PT,Human Anatomy I,PRA,AO,,,0,0,SUN,0900,1059
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),7831,ANAT111PT,Human Anatomy I,PRA,LO,,,0,0,MON,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7782,ANAT112PT,Human Anatomy II,PRA,B,,,0,0,WE,1500,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3917,ARAB101,Arabic Language,LEC,3,ONLINE,,90,90,SAT,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3923,ARAB101,Arabic Language,LEC,4,ONLINE,,90,90,SAT,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3978,ARAB101,Arabic Language,LEC,11,ONLINE,,90,92,SAT,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3933,ARAB101,Arabic Language,LEC,5,ONLINE,,90,87,SAT,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4030,ARAB101,Arabic Language,LEC,17,ONLINE,,80,62,MON,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4035,ARAB101,Arabic Language,LEC,18,ONLINE,,80,82,MON,0900,1150
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7475,BIOM.311,Biomechanics IV,PRA,N,,,0,0,TU,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7477,BIOM.311,Biomechanics IV,PRA,P,,,0,0,TU,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7466,BIOM.311,Biomechanics IV,PRA,F,445 R MC,70.0,0,0,SUN,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7691,BS211,Evaluation / Measurements I,PRA,JF,362 LB MC,50.0,30,0,TU,1300,1659
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7938,BS221,Electrotherapy I,PRA,S,362 LB MC,50.0,0,0,TH,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7582,BS341,Hydrotherapy,PRA,P,,,0,0,SUN,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7722,BS341,Hydrotherapy,PRA,V,,,0,0,MON,0900,1059
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7610,CAPU312,Clinical Practice for Geriatri,PRA,A,,,180,173,TH,1400,1459
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7610,CAPU312,Clinical Practice for Geriatri,PRA,A,,,180,173,MON,1300,1459
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7640,CAPU314,Clinical Practice for Cardiova,PRA,A,,,200,184,TH,0900,1355
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9499,CAPU314,Clinical Practice for Cardiova,PRA,AO,,,5,1,MON,0900,1255
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7640,CAPU314,Clinical Practice for Cardiova,PRA,A,,,200,184,MON,0900,1255
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9499,CAPU314,Clinical Practice for Cardiova,PRA,AO,,,5,1,TH,0900,1355
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8859,CAPU411,Clinical Practice for Integume,PRA,1O,,,5,3,TU,0900,1255
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8862,CAPU421,Physical Therapy for Integume,LEC,1O,,,5,3,SAT,0900,1155
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8864,CAPU421,Physical Therapy for Integume,PRA,AO,377 LB MC,30.0,5,3,MON,1100,1255
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),9104,CMED211,Community Health and Hygiene,LEC,1O,501 TH MC,170.0,5,0,MON,1000,1055
+Physical Therapy,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,7669,COMP101,Introduction to Computers,LEC,PHT,,,450,412,WE,1900,2200
+Physical Therapy,Excluded from UniTime Campus-1 Run,Central IT / Computer Requirement,8285,COMP101,Introduction to Computers,LEC,PT2,,,450,427,TU,1900,2200
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,8692,ENGL098,English Language,LEC,31,ONLINE,,80,63,SAT,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,8588,ENGL098,English Language,LEC,23,ONLINE,,70,71,TH,1300,1550
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4639,ENGL098,English Language,LEC,14,ONLINE,,85,86,TH,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4791,ENGL099,English Language,LEC,85,ONLINE,,92,93,WE,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4793,ENGL099,English Language,LEC,86,ONLINE,,92,93,WE,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4738,ENGL099,English Language,LEC,77,ONLINE,,92,97,TU,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4739,ENGL099,English Language,LEC,78,ONLINE,,92,95,TU,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4476,ENGL101,English Language I,LEC,164,ONLINE,,70,68,TH,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4467,ENGL101,English Language I,LEC,156,ONLINE,,60,45,TH,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4418,ENGL101,English Language I,LEC,142,ONLINE,,30,15,WE,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4478,ENGL101,English Language I,LEC,165,ONLINE,,70,65,TH,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4454,ENGL101,English Language I,LEC,151,ONLINE,,60,31,WE,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4466,ENGL101,English Language I,LEC,155,ONLINE,,80,79,TH,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4140,ENGL102,English Language II,LEC,205,ONLINE,,80,82,TH,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,3983,ENGL102,English Language II,LEC,186,ONLINE,,90,92,SUN,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4774,ENGL201,English Language III,LEC,255,ONLINE,,80,82,TH,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4431,ENGL201,English Language III,LEC,247,ONLINE,,83,86,WE,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4210,ENGL201,English Language III,LEC,248,ONLINE,,75,70,WE,1200,1450
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4048,ENGL201,English Language III,LEC,226,ONLINE,,75,72,MON,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4760,ENGL201,English Language III,LEC,251,ONLINE,,80,81,TH,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4763,ENGL201,English Language III,LEC,252,ONLINE,,80,81,TH,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4160,ENGL201,English Language III,LEC,237,ONLINE,,80,82,WE,0900,1150
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9560,FIRS411,First Aid,LEC,1,,,5,2,SAT,1500,1555
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9561,FIRS411,First Aid,PRA,A,,,5,2,TH,1100,1255
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7957,FIRS411E,First Aid,PRA,F,383 LB MC,30.0,0,0,TH,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7954,FIRS411E,First Aid,PRA,C,317 LB MC,30.0,0,0,TH,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7952,FIRS411E,First Aid,PRA,B,378 LB MC,30.0,0,0,TH,1300,1459
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7591,GYPD.411,Clinical Practice for Women H,PRA,A,,,100,100,SUN,0900,1159
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7592,GYPD.411,Clinical Practice for Women H,PRA,B,,,100,11,WE,0900,1159
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8857,GYPD411,Clinical Practice for Gynecol,PRA,1O,,,5,2,WE,0900,1155
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7312,GYPD421,Physical Therapy for Women He,PRA,FF,380 LB MC,30.0,0,0,TH,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7305,GYPD421,Physical Therapy for Women He,PRA,BF,,,0,0,MON,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7310,GYPD421,Physical Therapy for Women He,PRA,GF,377 LB MC,30.0,0,0,TH,1100,1259
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7531,GYPD511,Clinical Practice For Pediatri,PRA,A,,,250,213,SUN,0900,1259
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8959,GYPD511,Clinical Practice For Pediatri,PRA,AO,,,5,2,TH,0900,1355
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8959,GYPD511,Clinical Practice For Pediatri,PRA,AO,,,5,2,SUN,0900,1255
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7531,GYPD511,Clinical Practice For Pediatri,PRA,A,,,250,213,TH,0900,1359
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7709,GYPD525,Physical Therapy for Pediatri,PRA,D,,,0,0,MON,1300,1659
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7812,HPHY112PT,Human Physiology II,PRA,A,445 R MC,70.0,0,0,WE,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7815,HPHY112PT,Human Physiology II,PRA,B,,,0,0,WE,1300,1459
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6676,HUMN101,Behavior Psychology,LEC,7,ONLINE,,220,219,SUN,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6677,HUMN101,Behavior Psychology,LEC,8,ONLINE,,220,214,SUN,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6685,HUMN101,Behavior Psychology,LEC,13,ONLINE,,220,211,MON,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,6686,HUMN101,Behavior Psychology,LEC,14,ONLINE,,220,199,MON,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Online / University Requirements & Languages,4417,HUMN102,Scientific Thinking,LEC,14,ONLINE,,75,51,MON,1500,1750
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9584,MED312PT,Clinical Medicine For Cardiova,LEC,1,,,5,1,TU,1600,1755
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9507,MUSK412,Clinical Practice for Traumato,PRA,AO,,,5,1,TU,0900,1455
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9507,MUSK412,Clinical Practice for Traumato,PRA,AO,,,5,1,TH,0900,1155
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9384,MUSK412,Clinical Practice for Traumato,PRA,AS,,,0,2,TU,0900,1055
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7720,MUSK412,Clinical Practice for Traumato,PRA,1,,,250,149,TH,0900,1200
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9384,MUSK412,Clinical Practice for Traumato,PRA,AS,,,0,2,TH,0900,1555
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7720,MUSK412,Clinical Practice for Traumato,PRA,1,,,250,149,TU,0900,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7731,MUSK422,Physical Diagnosis & Examinati,PRA,DF,,,0,0,WE,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7734,MUSK422,Physical Diagnosis & Examinati,PRA,FM,315 LB MC,50.0,0,0,WE,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7865,MUSK426,Sport Physical Therapy,PRA,HM,,,0,0,WE,1500,1659
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7860,MUSK426,Sport Physical Therapy,PRA,DF,,,0,0,WE,1500,1659
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7859,MUSK426,Sport Physical Therapy,PRA,CF,372 LB MC,50.0,28,0,WE,1500,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9519,MUSK428,Tapping & Bandaging Techniqes,LEC,1,,,5,1,MON,1100,1155
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9520,MUSK428,Tapping & Bandaging Techniqes,PRA,AO,,,5,1,TH,1200,1355
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9566,NEUR512,Clinical Practice For Neurolog,PRA,AO,,,5,1,TU,0900,1355
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7415,NEUR512,Clinical Practice For Neurolog,PRA,A,,,300,218,SUN,0900,1359
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7415,NEUR512,Clinical Practice For Neurolog,PRA,A,,,300,218,TU,0900,1259
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9566,NEUR512,Clinical Practice For Neurolog,PRA,AO,,,5,1,SUN,0900,1255
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9496,NEUR522,Physical Therapy for Neuro Lo,LEC,1,,,5,1,TH,1300,1555
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9497,NEUR522,Physical Therapy for Neuro Lo,LEC,A,,,5,1,SAT,0900,1255
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9111,PROS412,Orthotics & Prosthetics,LEC,1,,,5,2,SUN,0900,1055
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9112,PROS412,Orthotics & Prosthetics,PRA,AO,362 LB MC,50.0,5,2,SUN,1500,1655
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9559,PT441,Evidence Based Practice,LEC,1,,,5,1,WE,1600,1755
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),9042,PT444E,Independet Study,PRA,0,,,10,0,MON,1500,1859
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8652,PT444E,Independet Study,PRA,2,,,10,10,SAT,1200,1559
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8653,PT444E,Independet Study,PRA,3,,,10,10,MON,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),8664,PT444E,Independet Study,PRA,12,,,0,0,MON,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8668,PT444E,Independet Study,PRA,13,,,10,10,MON,1400,1759
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8651,PT444E,Independet Study,PRA,1,,,10,10,WE,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),9363,PT444E,Independet Study,PRA,0,,,0,0,MON,1700,1959
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8656,PT444E,Independet Study,PRA,6,,,10,10,WE,1500,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8654,PT444E,Independet Study,PRA,4,,,10,10,MON,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8656,PT444E,Independet Study,PRA,6,,,10,10,MON,1700,1859
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8659,PT444E,Independet Study,PRA,8,,,10,10,MON,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8657,PT444E,Independet Study,PRA,7,,,10,10,MON,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8662,PT444E,Independet Study,PRA,10,,,10,10,MON,1500,1855
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8744,PT444E,Independet Study,PRA,0,,,10,10,MON,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8676,PT444E,Independet Study,PRA,16,,,10,10,WE,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,9195,PT444E,Independet Study,PRA,0,,,20,20,WE,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8669,PT444E,Independet Study,PRA,14,,,10,10,SAT,0900,1259
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),9363,PT444E,Independet Study,PRA,0,,,0,0,MON,1400,1459
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8661,PT444E,Independet Study,PRA,9,,,10,10,WE,1300,1659
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8663,PT444E,Independet Study,PRA,11,,,10,10,SAT,1600,1955
+Physical Therapy,Excluded from UniTime Campus-1 Run,Zero-Enrollment Ghost Section (Register = 0),8655,PT444E,Independet Study,PRA,5,,,1,0,SAT,1200,1559
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8861,PT444E,Independet Study,PRA,18,,,10,10,MON,1700,2055
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8752,PT444E,Independet Study,PRA,17,,,10,10,SAT,1200,1559
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8675,PT444E,Independet Study,PRA,15,,,10,10,SAT,0900,1259
+Physical Therapy,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),8770,SPORTSE,Sports culture,LEC,A1,,,600,536,MON,1500,1650
+Physical Therapy,Excluded from UniTime Campus-1 Run,Student Activities & Sports (Central Non-Room),9246,SPORTSE,Sports culture,LEC,9,,,15,20,WE,1100,1250
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,8855,SURG411PT,General Surgery and Intensive,LEC,1O,,,5,3,SUN,1300,1555
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7585,SURGPT411,Clinical Practice for Integume,PRA,A,,,100,81,WE,0900,1259
+Physical Therapy,Excluded from UniTime Campus-1 Run,Off-Room Clinical Rotation / Independent Study / Elective,7586,SURGPT411,Clinical Practice for Integume,PRA,B,,,100,35,TU,0900,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7299,SURGPT421,Physical Therapy for Integumen,PRA,G,,,0,0,MON,1100,1259
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7300,SURGPT421,Physical Therapy for Integumen,PRA,H,,,0,0,MON,1300,1459
+Physical Therapy,Core Matched Subject — Empty Ghost Section,Zero-Enrollment Ghost Section in Matched Course (Consolidated),7296,SURGPT421,Physical Therapy for Integumen,PRA,D,362 LB MC,50.0,0,0,MON,1100,1259

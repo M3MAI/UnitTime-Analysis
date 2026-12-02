@@ -1,0 +1,51 @@
+college_code,college,course,registrations,category
+12,NURS,HUMN101,890,University / Language / Online Requirement
+12,NURS,COMP101,876,University / Language / Online Requirement
+8,MED,PCD301,870,Hospital Bedside / Clinical Rotation (*P / PCD)
+9,PHAR,HU101,850,University / Language / Online Requirement
+10,PT,HUMN101,843,University / Language / Online Requirement
+10,PT,COMP101,839,University / Language / Online Requirement
+9,PHAR,IT101,837,University / Language / Online Requirement
+1,DENT,UHUMN102,784,University / Language / Online Requirement
+1,DENT,UCNI101,769,University / Language / Online Requirement
+8,MED,ENGL201,683,University / Language / Online Requirement
+1,DENT,UHUMN101,673,University / Language / Online Requirement
+13,HST,UCOMP101,635,University / Language / Online Requirement
+12,NURS,NUR201P,611,Hospital Bedside / Clinical Rotation (*P / PCD)
+1,DENT,UCOMP101,594,University / Language / Online Requirement
+1,DENT,UARAB101,580,University / Language / Online Requirement
+10,PT,ENGL201,560,University / Language / Online Requirement
+10,PT,SPORTSE,556,Student Activities & Sports (Non-Classroom)
+13,HST,UARAB101,545,University / Language / Online Requirement
+12,NURS,ENGL098,538,University / Language / Online Requirement
+13,HST,UENGL099,506,University / Language / Online Requirement
+1,DENT,SPORTSE,502,Student Activities & Sports (Non-Classroom)
+10,PT,ARAB101,494,University / Language / Online Requirement
+12,NURS,ARAB101,472,University / Language / Online Requirement
+8,MED,SUR401,465,Elective / Independent Study / Off-Cycle Offering
+8,MED,MED-401,464,Elective / Independent Study / Off-Cycle Offering
+8,MED,OBG401,463,Elective / Independent Study / Off-Cycle Offering
+8,MED,ACT509E,460,Student Activities & Sports (Non-Classroom)
+8,MED,PEAD401,455,Elective / Independent Study / Off-Cycle Offering
+12,NURS,NUR301P,449,Hospital Bedside / Clinical Rotation (*P / PCD)
+1,DENT,ISLAM101E,437,University / Language / Online Requirement
+13,HST,UHUMN102,429,University / Language / Online Requirement
+9,PHAR,ENGL099,389,University / Language / Online Requirement
+10,PT,ENGL099,388,University / Language / Online Requirement
+8,MED,ACT511E,365,Student Activities & Sports (Non-Classroom)
+8,MED,GYN501,358,Elective / Independent Study / Off-Cycle Offering
+8,MED,SUR501,356,Elective / Independent Study / Off-Cycle Offering
+8,MED,PED501,355,Elective / Independent Study / Off-Cycle Offering
+8,MED,GEN501,355,Elective / Independent Study / Off-Cycle Offering
+8,MED,REH501,355,Elective / Independent Study / Off-Cycle Offering
+8,MED,ORTH501,355,Elective / Independent Study / Off-Cycle Offering
+8,MED,MED501,354,Elective / Independent Study / Off-Cycle Offering
+13,HST,UCNI101,347,University / Language / Online Requirement
+1,DENT,UENGL099,331,University / Language / Online Requirement
+13,HST,UENGL098,323,University / Language / Online Requirement
+12,NURS,ENGL102,315,University / Language / Online Requirement
+9,PHAR,EN101,309,Elective / Independent Study / Off-Cycle Offering
+8,MED,PTSE,303,Elective / Independent Study / Off-Cycle Offering
+10,PT,ENGL101,302,University / Language / Online Requirement
+1,DENT,SWRMD601,302,Elective / Independent Study / Off-Cycle Offering
+1,DENT,OPATH711,301,Postgraduate / Diploma / Thesis (700–900 Level)

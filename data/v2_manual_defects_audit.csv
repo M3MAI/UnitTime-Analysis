@@ -1,0 +1,71 @@
+Defect_Type,College,Room,Room_Cap,Primary_Course_CRN,Secondary_Course_CRN,Schedule,Combined_Students,Excess_Over_Cap
+Room Double-Booking (Cross-College Collision),NURS / MED,SS 117 TH SS,500,NUR301 (CRN 4208),REP301 (CRN 2073),SUN 17:00-19:59 vs 17:00-17:50,1222,722
+Room Double-Booking (Cross-College Collision),NURS / MED,SS 117 TH SS,500,HS-301 (CRN 4218),REP301 (CRN 2073),SUN 12:00-13:59 vs 12:00-13:50,1202,702
+Room Double-Booking (Cross-College Collision),NURS / MED,SS 117 TH SS,500,ANAT-101 (CRN 3876),CNS301-1 (CRN 2072),SUN 15:00-16:59 vs 16:00-16:50,1062,562
+Room Double-Booking (Cross-College Collision),PT / NURS,MC 457 TH MC,400,ANAT211PT (CRN 8999),HS-403 (CRN 3802),SAT 15:00-15:55 vs 15:00-16:50,406,6
+Room Double-Booking (Cross-College Collision),HST / PT,SS 421 TH SS,250,DLT.215 (CRN 7966),PHAR311PT (CRN 7454),TUE 17:00-18:59 vs 17:00-18:59,402,152
+Room Double-Booking (Cross-College Collision),PT / NURS,SS 419 TH SS,250,MUSK.424 (CRN 7605),NUR402 (CRN 4112),MON 09:00-10:59 vs 09:00-12:59,366,116
+Room Double-Booking (Cross-College Collision),HST / PT,MC 435 R MC,70,HAIT215 (CRN 3565),HPHY111PT (CRN 8038),MON 11:00-11:59 vs 11:00-12:55,126,56
+Room Double-Booking (Cross-College Collision),PT / NURS,SS 318B TH SS,250,BS212 (CRN 7905),NUR-206 (CRN 4288),TUE 15:00-16:59 vs 15:00-16:59,104,0
+Room Double-Booking (Over-Capacity Multi-Course Clash),MED / MED,SS 117 TH SS,500,FHB101 (CRN 2025),URS301 (CRN 2074),SAT 11:00-11:50 vs 11:00-11:50,1161,661
+Room Double-Booking (Over-Capacity Multi-Course Clash),MED / MED,SS 117 TH SS,500,CNS301-2 (CRN 2071),MSK101-2 (CRN 2027),SAT 12:00-16:50 vs 13:00-14:50,1158,658
+Room Double-Booking (Over-Capacity Multi-Course Clash),MED / MED,SS 117 TH SS,500,CNS301-2 (CRN 2071),STA101 (CRN 2029),SAT 12:00-16:50 vs 12:00-12:50,1155,655
+Room Double-Booking (Over-Capacity Multi-Course Clash),MED / MED,SS 117 TH SS,500,BIO101 (CRN 2028),CNS301-2 (CRN 2071),SAT 15:00-16:50 vs 12:00-16:50,1146,646
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,PH 140 TH PH,460,AHST.101 (CRN 2677),AHST101 (CRN 2679),TUE 09:00-10:50 vs 09:00-10:50,505,45
+Room Double-Booking (Over-Capacity Multi-Course Clash),DENT / DENT,PH 515 TH PH,125,PHARM1711 (CRN 4841),PHARM2711 (CRN 4842),TUE 15:00-16:50 vs 15:00-16:50,221,96
+Room Double-Booking (Over-Capacity Multi-Course Clash),PT / PT,MC 501 TH MC,170,GYPD.521 (CRN 7755),GYPD521 (CRN 8954),WED 09:00-11:59 vs 09:00-11:55,219,49
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,MC 501 TH MC,170,DLT.213 (CRN 7926),DLT213 (CRN 2509),SUN 12:00-12:59 vs 11:00-12:59,190,20
+Room Double-Booking (Over-Capacity Multi-Course Clash),DENT / DENT,PH 515 TH PH,125,MICRO711 (CRN 4863),MICRO712 (CRN 4855),MON 11:00-11:50 vs 11:00-12:50,142,17
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 308 R SS,90,PG202 (CRN 6413),PGC202 (CRN 5552),WED 11:00-12:55 vs 11:00-12:55,114,24
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 308 R SS,90,PO202 (CRN 5934),POC202 (CRN 6297),MON 09:00-10:55 vs 09:00-10:55,99,9
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 307 R SS,90,MD201 (CRN 5732),MDC201 (CRN 8631),TUE 13:00-14:55 vs 13:00-14:55,97,7
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 308 R SS,90,PC601 (CRN 5688),PCC601 (CRN 5584),SUN 09:00-10:55 vs 09:00-10:55,93,3
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 308 R SS,90,PC601 (CRN 5688),PHCM432 (CRN 6196),SUN 09:00-10:55 vs 09:00-10:55,92,2
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,MC 417 LB MC,35,HAIT316 (CRN 3535),RMIT302 (CRN 2915),TUE 12:00-13:59 vs 12:00-16:55,87,52
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,MC 417 LB MC,35,HAIT315 (CRN 3591),RMIT302 (CRN 2915),TUE 14:00-15:59 vs 12:00-16:55,69,34
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,MC 417 LB MC,35,MRMIT518 (CRN 6705),RMIT302 (CRN 2711),SUN 15:00-15:55 vs 15:00-18:55,63,28
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,MC 417 LB MC,35,MRMIT504 (CRN 6701),RMIT302 (CRN 2711),SUN 11:00-11:55 vs 11:00-12:55,62,27
+Room Double-Booking (Over-Capacity Multi-Course Clash),HST / HST,MC 417 LB MC,35,MRMIT510 (CRN 6704),RMIT302 (CRN 2711),SUN 12:00-12:55 vs 11:00-12:55,62,27
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,PH 330 LB PH,55,PA202 (CRN 5577),PAC202 (CRN 5747),SUN 13:00-14:55 vs 13:00-14:55,59,4
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 202 LB SS,55,BIOC212 (CRN 8613),PB402 (CRN 6365),TUE 17:00-18:55 vs 17:00-18:55,58,3
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,PH 130 LB PH,55,PM402 (CRN 6525),PMC402 (CRN 6275),WED 09:00-10:55 vs 09:00-10:55,58,3
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,SS 201 LB SS,55,PG202 (CRN 6518),PGC202 (CRN 5547),WED 09:00-10:55 vs 09:00-10:55,58,3
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,PH 130 LB PH,55,MICR211 (CRN 5686),PM301 (CRN 6492),WED 17:00-18:55 vs 17:00-18:55,57,2
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,PH 430 LB PH,55,PT202 (CRN 6205),PTC202 (CRN 6301),SUN 11:00-12:55 vs 11:00-12:55,57,2
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,PH 130 LB PH,55,MICR211 (CRN 5691),PM301 (CRN 6398),THU 11:00-12:55 vs 11:00-12:55,56,1
+Room Double-Booking (Over-Capacity Multi-Course Clash),PHAR / PHAR,PH 129 LB PH,55,PM403 (CRN 6624),PMC403 (CRN 6280),WED 11:00-11:55 vs 11:00-11:55,56,1
+Single-Section Over-Capacity Violation,NURS,MC 457 TH MC,400,PHARM201 (CRN 3895),-,LEC,766,366
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,HIM201 (CRN 2040),-,LEC,710,310
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,HIM201 (CRN 2040),-,LEC,710,310
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,HIM201 (CRN 2040),-,LEC,710,310
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,HIM201 (CRN 2040),-,LEC,710,310
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,HIM201 (CRN 2040),-,LEC,710,310
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,CVS201 (CRN 2039),-,LEC,698,298
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,CVS201 (CRN 2039),-,LEC,698,298
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,CVS201 (CRN 2039),-,LEC,698,298
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,CVS201 (CRN 2039),-,LEC,698,298
+Single-Section Over-Capacity Violation,MED,MC 260 TH MC,400,MET201 (CRN 2042),-,LEC,685,285
+Single-Section Over-Capacity Violation,MED,SS 117 TH SS,500,CNS301-2 (CRN 2071),-,LEC,779,279
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,CNS301-2 (CRN 2071),-,LEC,779,279
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,CNS301-2 (CRN 2071),-,LEC,779,279
+Single-Section Over-Capacity Violation,MED,SS 117 TH SS,500,URS301 (CRN 2074),-,LEC,778,278
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,URS301 (CRN 2074),-,LEC,778,278
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,URS301 (CRN 2074),-,LEC,778,278
+Single-Section Over-Capacity Violation,NURS,MC 451 R MC,36,NUR202 (CRN 4396),-,PRA,310,274
+Single-Section Over-Capacity Violation,MED,SS 117 TH SS,500,CNS301-1 (CRN 2072),-,LEC,773,273
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,CNS301-1 (CRN 2072),-,LEC,773,273
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,MSK101-1 (CRN 2020),-,LEC,729,269
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,MSK101-1 (CRN 2020),-,LEC,729,269
+Single-Section Over-Capacity Violation,MED,SS 117 TH SS,500,REP301 (CRN 2073),-,LEC,759,259
+Single-Section Over-Capacity Violation,MED,SS 117 TH SS,500,REP301 (CRN 2073),-,LEC,759,259
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,REP301 (CRN 2073),-,LEC,759,259
+Single-Section Over-Capacity Violation,MED,SS 218 TH SS,500,REP301 (CRN 2073),-,LEC,759,259
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,FHB101 (CRN 2019),-,LEC,717,257
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,FHB101 (CRN 2019),-,LEC,717,257
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,MSK101-2 (CRN 2021),-,LEC,708,248
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,MSK101-2 (CRN 2021),-,LEC,708,248
+Single-Section Over-Capacity Violation,NURS,MC 307 R MC,60,NUR202 (CRN 3846),-,PRA,300,240
+Single-Section Over-Capacity Violation,MED,PH 140 TH PH,460,PSY101 (CRN 2024),-,LEC,687,227
+Single-Section Over-Capacity Violation,MED,KC KC1,110,HIM201 (CRN 2051),-,LEC,336,226
+Single-Section Over-Capacity Violation,MED,KC KC1,110,HIM201 (CRN 2051),-,LEC,336,226
+Single-Section Over-Capacity Violation,MED,KC KC1,110,HIM201 (CRN 2051),-,LEC,336,226

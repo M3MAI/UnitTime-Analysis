@@ -1,0 +1,40 @@
+Metric,Manual_Banner,Old_UniTime,New_UniTime
+Students in Scope,19257,19257,19257
+Evaluated Students (>=1 Matched Course),19232,17337,17337
+Matched Course Registrations,123541,99510,99510
+Course Match Coverage (%),88.0,70.88,70.88
+Time-Feasible Conflict-Free Students,19214,16538,17076
+Time-Feasible Conflict-Free Students (%),99.91,95.39,98.49
+Students with Conflicting Schedule,18,799,261
+Conflict-Free Course Registrations (%),99.99,99.11,99.72
+Students with 1 Conflict,18,721,240
+Students with 2 Conflicts,0,72,20
+Students with 3+ Conflicts,0,6,1
+Multi-Section Pair Rescue Rate (%),99.99,99.25,99.79
+Capacity-Aware Seated & Conflict-Free (Excl >=900) (%),84.54,89.76,91.14
+Strict Real-Room Seated & Conflict-Free (<900 Only) (%),28.08,56.07,91.14
+Scheduled Sections / Classes,3479,1578,1812
+Real Physical Room Assignment Rate (%),60.62,98.92,100.0
+Room Double-Bookings (Hard / Over-Cap / Cross-Col),404,0,0
+Room Double-Bookings (All Distinct-Course Pairs),446,0,0
+Instructor Double-Bookings,N/A (Not in Banner CSV),0,0
+Over-Capacity Room Violations (<900 Cap),357,0,1
+Over-Capacity Overflow Student-Seats,21191,0,2
+Dummy (>=900) Rooms Count,292,17,0
+Missing / TBA Rooms Count,915,0,0
+Unique Physical Rooms Used (<900 Cap),100,106,168
+Weekly Physical Room-Hours (Deduplicated),3277.6,2823.3,3310.7
+Mean Seat Fill Rate (%),58.69,73.78,87.65
+Median Seat Fill Rate (%),61.82,87.27,95.0
+Too-Big Rooms (>1.5x Class Size) (%),53.46,27.73,8.61
+Too-Big Rooms (>2.0x Class Size) (%),42.93,19.61,7.59
+Wasted Seat-Hours / Week,208660.8,107448.0,31039.5
+Peak Concurrent Physical Rooms,79,81,100
+Evening Meetings (>=17:00),357,0,0
+Latest Scheduled End Time,22:50,16:50,16:50
+Day-of-Week Load CV (%),10.59,12.42,14.98
+Same-Subpart Time Spread (>=2 Slots) (%),93.22,99.59,99.63
+Student Avg Study Days / Week,4.69,4.63,4.75
+Student Avg Daily Idle Gap (Hours),0.73,0.63,0.63
+Student Back-to-Back Class Rate (%),77.87,70.26,63.85
+Student Cross-Building Back-to-Back Rate (%),17.94,51.51,65.45

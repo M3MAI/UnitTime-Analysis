@@ -1,33 +1,49 @@
-# Executive Briefing Memo: Campus-1 Timetable Transformation (Manual Banner vs. UniTime AI)
-**Prepared for:** Vice President for Academic Affairs, IT Director & Campus-1 Deans  
-**Scope:** All 5 Campus-1 Colleges (*Dentistry, Medicine, Nursing, Pharmacy, Physical Therapy*) — 100% Programmatic Audit (`0` unparsed PDF lines across `4,567` schedule rows)  
-**Reading Time:** 2 Minutes
+# Executive Briefing Memo: Campus 1 3-Way Timetable Benchmark & Student Registration Replay (`Term 202710`)
+**Prepared for:** University President, Vice President for Academic Affairs, IT Director & Campus-1 Deans  
+**Evaluated Generations:** `Manual_Banner` (Banner SSRMEET CSV) vs. `Old_UniTime (v1)` vs. `New_UniTime (v2 — Committed Solution #1227620352)`  
+**Ground-Truth Benchmark:** `300,601` actual student course registrations (`22,734` Campus-1 students across `DENT 1, MED 8, PHAR 9, PT 10, NURS 12, HST 13`)
 
 ---
 
-## 1. Bottom Line Up Front (BLUF)
-Across the **441 matched Campus-1 courses**, migrating from manual siloed Banner scheduling (`Must_*.pdf`) to AI-optimized multi-college UniTime scheduling (`MyTest_*.pdf`) **consolidates scheduled class meetings by 36.7%** (`2,493` -> `1,578`; **-32.6%** vs. `2,343` active meetings), **saves 519 physical room-slots (`976.7` room-hours) every week**, **eliminates 100% of physical classroom overcrowding (`343` rows / `20,257` overflow seats -> `0`)**, and **ends 100% of Campus-1 classes by `16:50` instead of `22:00`** — with **`0` room double-bookings and `0` instructor double-bookings** across all `1,578` classes.
+## 1. Top 5 Strategic Wins for University Leadership
+1. **`-67.3%` Student Conflict Reduction (`Old_UniTime v1` -> `New_UniTime v2`):** On identical 5-college student baskets (**Scope A**: `17,337` evaluated students), `New_UniTime` lifts time-feasible conflict-free schedules from **`95.39%` (`16,538`) to `98.49%` (`17,076`)**, rescuing **`538` additional students** (`799 -> 261` clashes) and eliminating 100% of v1's worst mega-cohort bottlenecks (`PHAR PHCE21`, `DENT ANAT201`, `DENT DMAT202`, `NURS NUR303`).
+2. **`3.1x` Higher Verified Physical-Room Seating Than `Manual_Banner` (`91.1%` vs. `28.1%`):** While `Manual_Banner` appears `99.9%` conflict-free in naïve *time-only* checks (because students self-selected sections *after* `Manual_Banner` was published and `42.5%` of Manual rows lacked valid `<900` physical rooms), enforcing real physical room capacities (`<900` seats) collapses `Manual_Banner` to **`28.1%`** (`29.4%` in Scope B) and `Old_UniTime` to **`56.1%`** (due to 17 `RmCap=999` clinic lectures), whereas **`New_UniTime` seats `91.1%` (Scope A) / `90.2%` (Scope B) in verified real physical rooms**.
+3. **`100%` Elimination of Manual Operational Hazards & Post-5 PM Evening Classes:** Across all 6 colleges (**Scope B**), `Manual_Banner` suffered **`418` hard physical room double-bookings** (`461` distinct-course overlaps), **`410` over-capacity room violations (`22,705` overflow seats)**, **`292` dummy `>=900` rows**, **`1,138` missing/TBA rooms**, and **`402` evening classes (`>=17:00`, running until `22:50`)**. `New_UniTime` achieves **`0` room clashes, `0` instructor clashes, `0` dummy `>=900` rooms, `0` missing rooms (`100.0%` real-room cleanliness), and `0` evening classes (all finish `<= 16:50`)**.
+4. **Transformational Space Right-Sizing (`87.8%` Mean / `94.5%` Median Fill & `-84.8%` Empty Seat-Hours):** `New_UniTime` places **`89.0%`** of classes inside the optimal `75–100%` room fill band (up from `25.5%` in `Manual_Banner`), slashes oversized rooms (`>1.5x` class size) from **`53.1%` -> `8.1%`** (Solver metric: `6.84%`), and cuts empty wasted seat-hours from **`227,469` -> `34,562` seat-hrs/wk (`-85.1%` Scope A / `-84.8%` Scope B)**.
+5. **Seamless Onboarding of College `13 (HST)` into Shared Campus-1 Halls:** `New_UniTime` absorbed **all `202` `HST` classes (`3,477` students)** across `TC, MC, PH, SS, HS, KC` — sharing 250–500 seat halls (`MC 457`, `SS 218`, `SS 220`, `PH 115`) across up to all 6 colleges with **`0` collisions**, lifting `HST` verified real-room seating from **`36.5%` -> `85.0%`** and eliminating all `45` `HST` evening meetings.
 
-## 2. Five Headline Numbers to Quote in the Meeting
-1. **Zero Safety & Overcrowding Violations (`343` -> `0`):** Manual schedules packed `20,257` overflow student-seats above physical room limits (worst in Medicine: `116` rows, `122.0%` median fill, up to `700+` students in `400-460` seat halls; Dentistry: `119` rows; PT: `68` rows; Nursing: `39` rows). UniTime achieves **100.0% physical capacity compliance (`CrnCap <= RmCap`)**.
-2. **Zero Late-Evening Classes (`282` -> `0`):** Manual forced `282` meetings (`255` Core) to start at or after `17:00`, running until `22:00`. UniTime finishes **every class across all 5 colleges by `16:50`**, saving ~30 evening building-hours/week.
-3. **100% Roomed & Zero Ghost Clutter:** Manual left **`592` active non-online meetings** (`370` Core) with **no room assigned** and carried **`249` empty `Register = 0` ghost rows** (`150` Core). UniTime rooms **100% (`1,578 / 1,578`)** of classes with **`0` ghosts**.
-4. **Right-Sized Campus Footprint (`72.0%` -> `86.7%` Median Fill):** Peak simultaneous Core Active demand drops from **`108` classes** (`125` Full) to **`82` rooms** at Sunday `13:00` peak — leaving **28 of 110 Campus-1 rooms (`25.5%`) free** for growth and ad-hoc exams.
-5. **Multi-College Room Sharing Without Collisions (`49.9%` Shared, `0` Overlaps):** `787` classes run in shared buildings (`SS`, `PH`, `MC`, `BS`, `KC`), unlocking `92` `MC`/`KC` slots for Pharmacy while eliminating Manual's cross-college room collision (`SS 318B TH SS`, Nursing vs. PT).
+---
 
-## 3. College-by-College Apples-to-Apples Snapshot
-| College | Matched Subj | Core All -> Active -> UniTime | Core Mtgs Saved | Room-Slots Saved | Overcrowded Rows (Must -> UT) | >=17:00 Evening (Must -> UT) | Median Fill (Core -> UT) |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| **Dentistry** | 79 | 628 / 588 -> **451** | **-28.2%** | -27.1% | 119 -> **0** | 72 -> **0** | 86.0% -> **94.0%** |
-| **Medicine** | 59 | 427 / 424 -> **101** | **-76.3%** | -38.8% | 116 -> **0** | 54 -> **0** | 122.0% -> **84.6%** |
-| **Nursing** | 40 | 99 / 99 -> **81** | **-18.2%** | +6.6%* | 39 -> **0** | 19 -> **0** | 100.2% -> **81.1%** |
-| **Pharmacy** | 188 | 874 / 793 -> **675** | **-22.8%** | -22.1% | 1 -> **0** | 129 -> **0** | 48.9% -> **81.2%** |
-| **Physical Therapy** | 75 | 465 / 439 -> **270** | **-41.9%** | -27.2% | 68 -> **0** | 8 -> **0** | 76.7% -> **88.2%** |
-| **Campus 1 Total** | **441** | **2,493 / 2,343 -> 1,578** | **-36.7%** | **-24.8%** | **343 -> 0** | **282 -> 0** | **72.0% -> 86.7%** |
+## 2. Executive KPI Summary Tables (Scope A & Scope B)
 
-*\*Nursing room-slots (`76 -> 81`): Manual left 23 of Nursing's 99 active core classes unroomed; UniTime cut total core classes `-18.2%` (`99 -> 81`) while giving 100% physical rooms. Medicine Core (`427`) includes `232` unroomed hospital clinical `PRA` rows; strict `LEC`-only consolidation is `-48.2%` (`195 -> 101`).*
+### Scope A — Apples-to-Apples 3-Way Comparison (5 Core Colleges: `DENT 1, MED 8, PHAR 9, PT 10, NURS 12`)
+| KPI Metric | `Manual_Banner` | `Old_UniTime (v1)` | `New_UniTime (v2)` | Strategic Verdict |
+|---|---:|---:|---:|---|
+| **Evaluated Students (`19,257` in Scope)** | 19,232 | 17,337 | **17,337** | Identical 5-college core student cohort on v1 vs. v2 |
+| **Time-Feasible Conflict-Free (%)** | 99.91%* | 95.39% | **98.49%** | **`-67.3%` clashes eliminated vs. v1 (`799 -> 261`)** |
+| **Capacity-Aware Seated (`Excl >=900` %)** | 84.54% | 89.76% | **91.14%** | **`New_UniTime` beats `Manual_Banner` by `+6.60 pts`** |
+| **Strict Real-Room (`<900`) Seated (%)** | 28.08% | 56.07% | **91.14%** | **`+63.06 pts` vs. Manual (`+35.07 pts` vs. Old v1)** |
+| **Hard Room / Instructor Double-Bookings** | 404 / N/A | 0 / 0 | **0 / 0** | 100% collision-free rooms & faculty |
+| **Over-Capacity / Dummy `>=900` / Missing** | 357 / 292 / 915 | 0 / 17 / 0 | **1\*\* / 0 / 0** | **100.0% real-room cleanliness (`169` rooms)** |
+| **Mean / Median Seat Fill Rate (%)** | 58.7% / 61.8% | 73.8% / 87.3% | **87.7% / 95.0%** | Optimal right-sizing across 8 time patterns (`1h..6h`) |
+| **Too-Big (`>1.5x`) / Wasted Seat-Hrs/Wk** | 53.5% / 208,661 | 27.7% / 107,448 | **8.6% / 31,040** | **`-85.1%` weekly empty seat-hours vs. Manual** |
+| **Evening Meetings (`>=17:00`) / Latest End** | 357 (`22:50`) | 0 (`16:50`) | **0 (`16:50`)** | Reclaims ~30 evening building-hours/week |
 
-## 4. Transparent Pre-Production Fixes & Immediate Leadership Decisions
-1. **Fix Banner's Dummy `RmCap = 999` Dental Clinics (1-Minute SQL Fix):** Banner exported `PH CLA/CLB/CLC LB PH` with `RmCap = 999`, causing UniTime to place **17 large lectures** (up to `CrnCap = 986`) into dental clinics. **Action:** Execute `UPDATE room SET capacity = 40 WHERE name IN ('CLA LB PH','CLB LB PH','CLC LB PH');`, restrict clinics to Dentistry `PRA`, and split cohorts `>500` into 2 sections in `SS 117/218/220 TH SS` (`Cap 500`).
-2. **Activate Exact Course Durations (`1h..6h`):** This benchmark used uniform `110-min` (`2h`) blocks. Our **12-Time-Pattern Engine (`1h..6h`)** is already built and ready once Deans/Registrar supply exact `Lec_Hours` and `Prac_Hours`.
-3. **Confirm `KC 1` (`Cap 30`) vs. `KC1` (`Cap 110`) Naming & Greenlight Campus-2 Rollout:** Have Facilities verify `KC 1` / `KC1` room codes (`2` Tue/Thu `09:00` pairs) and authorize applying this automated Banner-hygiene + UniTime pipeline to **Campus 2**.
+### Scope B — Full 6-College Campus 1 Footprint (`1, 8, 9, 10, 12` + `13 HST`)
+| KPI Metric | `Manual_Banner (6 Col)` | `New_UniTime v2 (6 Col)` | `HST (13)` Manual -> New v2 |
+|---|---:|---:|---:|
+| **Evaluated Students (`22,734` Total)** | 22,709 | **20,626** | 3,477 -> **3,289** |
+| **Time-Feasible Conflict-Free (%)** | 99.90%* | **96.57%** | 99.86%* -> **86.41%** |
+| **Strict Real-Room (`<900`) Seated (%)** | 29.38% | **90.17%** | 36.55% -> **85.04%** |
+| **Scheduled Classes / Real-Room Rate** | 3,995 (58.4%) | **2,014 (100.0%)** | 516 (43.1%) -> **202 (100.0%)** |
+| **Hard Room Clashes / Over-Cap Rows** | 418 / 410 | **0 / 1\*\*** | 12 / 53 -> **0 / 0** |
+| **Mean Fill % / Wasted Seat-Hrs/Wk** | 60.1% / 227,469 | **87.8% / 34,562** | 73.1% -> **88.9% (`-81.3%` waste)** |
+
+*\*Manual time-only % reflects post-publication student self-selection in Banner plus unroomed/over-stuffed sections. \*\*Single New_UniTime over-cap row is `PT BS341 Lec 1` (`277` cap in `275`-seat `PH 116 TH PH`, `+2` seats / `0.7%`).*
+
+---
+
+## 3. Transparent Caveats & High-ROI Phase-2 Recommendations
+1. **Surgical Fix for `HST (13)` 2nd-Year Medical Lab Cohort (`MLT.202`):** `196` of `HST`'s `447` clashes stem from single-section `MLT.202 Lec 1` (`SUN 15:00`) overlapping core co-requisites (`MLT.201` / `MLT.203`). Splitting `MLT.202` into 2 sections or adding a `Block` curriculum reservation lifts `HST` conflict-free % from `86.4%` to **`>96%`**.
+2. **Tag Hybrid/Online University Requirement Sections Explicitly:** `COMP101` (Medicine: `1,182` reg vs `550` physical seats), `UENGL101` (Dentistry: `345` reg vs `60` physical seats), and `ENGL098` (Pharmacy: `224` reg vs `50` physical seats) only imported their in-person subsets into UniTime; tagging online sections cleanly lifts real-room seated % above **`96%`** campus-wide.
+3. **Standardize Banner `COLL_CODE` for Nursing (`06` -> `12`) & `RPROT301` (`00` -> `01`):** Banner `SSBSECT` still tags Nursing sections as `COLL_CODE=6` while `SGBSTDN` student records use `12`; aligning Banner section ownership prevents downstream reporting gaps.

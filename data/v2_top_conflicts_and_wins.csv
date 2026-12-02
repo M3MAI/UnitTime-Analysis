@@ -1,0 +1,97 @@
+Category,College,Pair,Affected_Students,Detail
+Top Conflict (Manual_Banner),MED,MED: MFIE × PTSE,6,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),MED,MED: NUTRE × OPTH401,1,Single-Section LEC Clash (MON 16:00-16:40)
+Top Conflict (Manual_Banner),PT,PT: ANAT211PT × BIOC112PT,1,"Multi-Component Overlap (ANAT211PT[L:1,P:1] x BIOC112PT[L:2,P:0])"
+Top Conflict (Manual_Banner),PT,PT: ANAT211PT × BIOM211,1,"Multi-Component Overlap (ANAT211PT[L:1,P:1] x BIOM211[L:3,P:0])"
+Top Conflict (Manual_Banner),PT,PT: ANAT211PT × HPHY211PT,1,"Multi-Component Overlap (ANAT211PT[L:1,P:1] x HPHY211PT[L:3,P:0])"
+Top Conflict (Manual_Banner),PHAR,PHAR: MICR311 × PHCM431,1,"Multi-Component Overlap (MICR311[L:2,P:1] x PHCM431[L:4,P:7])"
+Top Conflict (Manual_Banner),PT,PT: BIOC312PT × MUSK412,1,"Multi-Component Overlap (BIOC312PT[L:3,P:0] x MUSK412[L:0,P:3])"
+Top Conflict (Manual_Banner),MED,MED: LMT302 × MSK102-1,1,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),MED,MED: MSK102-1 × OPH302,1,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),HST,HST: HAIT316 × HAIT411,1,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),MED,MED: MED402-1 × SUR501,1,Single-Section LEC Clash (SAT 13:00-13:55)
+Top Conflict (Manual_Banner),HST,HST: AHST107 × RCT468,1,Single-Section LEC Clash (MON 15:00-16:50)
+Top Conflict (Manual_Banner),HST,HST: AHST401 × HAIT316,1,Single-Section LEC Clash (TUE 13:00-14:50)
+Top Conflict (Manual_Banner),NURS,NURS: NUR301 × PHARM201,1,Single-Section LEC Clash (SUN 17:00-19:59)
+Top Conflict (Manual_Banner),DENT,DENT: CLORT811 × CLORT833,1,"Multi-Component Overlap (CLORT811[L:0,P:2] x CLORT833[L:0,P:1])"
+Top Conflict (Manual_Banner),HST,HST: AHST301 × HAIT317,1,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),MED,MED: BLHRE × SUR401-1,1,Single-Section LEC Clash (WED 12:00-12:55)
+Top Conflict (Manual_Banner),DENT,DENT: NSURG812 × OMFS813,1,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),DENT,DENT: OMFS823 × OSURG832,1,"Multi-Component Overlap (OMFS823[L:0,P:1] x OSURG832[L:1,P:1])"
+Top Conflict (Manual_Banner),HST,HST: MRMIT516 × RMIT302,1,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Manual_Banner),DENT,DENT: MICRO711 × OSURG712,1,Single-Section LEC Clash (MON 11:00-11:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: NPC906 × PHCE21,73,Single-Section LEC Clash (WED 09:00-10:50)
+Top Conflict (Old_UniTime),DENT,DENT: DMAT202 × PHARM202,48,Single-Section LEC Clash (THU 11:00-12:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: PIE04 × PL904,47,Single-Section LEC Clash (SUN 13:00-14:50)
+Top Conflict (Old_UniTime),NURS,NURS: HS-302 × NUR303,38,Single-Section LEC Clash (THU 15:00-16:50)
+Top Conflict (Old_UniTime),DENT,DENT: ANAT201 × DMAT202,33,Single-Section LEC Clash (THU 11:00-12:50)
+Top Conflict (Old_UniTime),DENT,DENT: GANAT102 × HDENT.101,29,Single-Section LEC Clash (WED 09:00-10:50)
+Top Conflict (Old_UniTime),DENT,DENT: ANAT201 × PHARM202,26,Single-Section LEC Clash (THU 11:00-12:50)
+Top Conflict (Old_UniTime),MED,MED: ELME × ENT302,25,Single-Section LEC Clash (TUE 11:00-12:50)
+Top Conflict (Old_UniTime),MED,MED: DHB202-1 × HMDE,24,Single-Section LEC Clash (TUE 15:00-16:50)
+Top Conflict (Old_UniTime),DENT,DENT: DMAT.201 × EPMAG1E,23,Single-Section LEC Clash (MON 15:00-16:50)
+Top Conflict (Old_UniTime),PT,PT: BIOM212 × BS355,21,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (Old_UniTime),PHAR,PHAR: PG505 × PM403,20,Single-Section LEC Clash (SUN 09:00-10:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: PB503 × PO303,16,Single-Section LEC Clash (TUE 11:00-12:50)
+Top Conflict (Old_UniTime),MED,MED: CNS301-2 × REM202,16,Single-Section LEC Clash (SUN 15:00-16:50)
+Top Conflict (Old_UniTime),DENT,DENT: MDEM1E × OSURG.401,14,Single-Section LEC Clash (TUE 15:00-16:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: PLE07 × PT909,13,Single-Section LEC Clash (TUE 11:00-12:50)
+Top Conflict (Old_UniTime),DENT,DENT: FPROT502 × PERIO.501,12,Single-Section LEC Clash (WED 13:00-14:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: PB402 × PG303,12,Single-Section LEC Clash (TUE 15:00-16:50)
+Top Conflict (Old_UniTime),DENT,DENT: ANAT201 × BICHEM102,12,Single-Section LEC Clash (THU 11:00-12:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: MDC201 × PGC303,12,Single-Section LEC Clash (THU 09:00-10:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: NP005 × PB503,11,Single-Section LEC Clash (TUE 11:00-12:50)
+Top Conflict (Old_UniTime),DENT,DENT: APHARM301 × BIOL101,10,"Multi-Component Overlap (APHARM301[L:2,P:6] x BIOL101[L:1,P:17])"
+Top Conflict (Old_UniTime),PHAR,PHAR: MD606 × PT505,9,Single-Section LEC Clash (SAT 13:00-14:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: PA202 × PT101,9,Single-Section LEC Clash (SAT 11:00-12:50)
+Top Conflict (Old_UniTime),PHAR,PHAR: PLC502 × PMC706,9,Single-Section LEC Clash (WED 11:00-12:50)
+Top Conflict (New_UniTime),HST,HST: MLT.201 × MLT.202,196,Single-Section LEC Clash (SUN 13:00-15:50)
+Top Conflict (New_UniTime),HST,HST: DLT.211 × DLT.212,152,Single-Section LEC Clash (TUE 10:00-10:50)
+Top Conflict (New_UniTime),HST,HST: HAIT.211 × HAIT.215,37,"Multi-Component Overlap (HAIT.211[L:1,P:1] x HAIT.215[L:1,P:1])"
+Top Conflict (New_UniTime),HST,HST: HAIT.215 × HAIT.216,37,"Multi-Component Overlap (HAIT.215[L:1,P:1] x HAIT.216[L:1,P:1])"
+Top Conflict (New_UniTime),HST,HST: AHST401 × DLT413,26,Single-Section LEC Clash (SUN 11:00-12:50)
+Top Conflict (New_UniTime),HST,HST: DLT413 × DLT416,26,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (New_UniTime),NURS,NURS: HS-301 × PARA202,26,Single-Section LEC Clash (SUN 15:00-16:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PG505 × PT404,24,Single-Section LEC Clash (THU 09:00-10:50)
+Top Conflict (New_UniTime),PHAR,PHAR: NP005 × PB503,11,Single-Section LEC Clash (TUE 11:00-11:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PI003 × PL005,8,"Multi-Component Overlap (PI003[L:1,P:1] x PL005[L:1,P:1])"
+Top Conflict (New_UniTime),HST,HST: AHST301 × HAIT.216,7,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (New_UniTime),PHAR,PHAR: PHCM432 × PHCM531,6,Single-Section LEC Clash (SAT 11:00-12:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PC803 × PLE07,6,Single-Section LEC Clash (SAT 09:00-10:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PMC402 × PTC506,6,Single-Section LEC Clash (WED 09:00-10:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PCC601 × PTC709,6,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (New_UniTime),PHAR,PHAR: PHCM432 × PHCT542,5,"Multi-Component Overlap (PHCM432[L:1,P:2] x PHCT542[L:2,P:1])"
+Top Conflict (New_UniTime),PHAR,PHAR: PC904 × PL803,5,Single-Section LEC Clash (WED 11:00-12:50)
+Top Conflict (New_UniTime),HST,HST: DLT213 × DLT311,5,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (New_UniTime),PHAR,PHAR: MSC401 × POC202,5,Single-Option Course vs Fixed Cohort Slot
+Top Conflict (New_UniTime),DENT,DENT: ENDO.402 × ORAD401,5,Single-Section LEC Clash (SAT 11:00-11:50)
+Top Conflict (New_UniTime),HST,HST: AHST.111 × DLT.211,5,Single-Section LEC Clash (TUE 09:00-10:50)
+Top Conflict (New_UniTime),HST,HST: AHST.111 × DLT.212,5,Single-Section LEC Clash (TUE 09:00-10:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PM403 × PM806,4,Single-Section LEC Clash (SAT 16:00-16:50)
+Top Conflict (New_UniTime),PHAR,PHAR: PG606 × PI701,4,"Multi-Component Overlap (PG606[L:1,P:1] x PI701[L:2,P:10])"
+Top Conflict (New_UniTime),HST,HST: HAIT211 × HAIT414,4,Single-Section LEC Clash (MON 09:00-11:50)
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: NPC906 × PHCE21,73,"Old_UniTime=73, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: DMAT202 × PHARM202,48,"Old_UniTime=48, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PIE04 × PL904,47,"Old_UniTime=47, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),NURS,NURS: HS-302 × NUR303,38,"Old_UniTime=38, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: ANAT201 × DMAT202,33,"Old_UniTime=33, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: GANAT102 × HDENT.101,29,"Old_UniTime=29, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: ANAT201 × PHARM202,26,"Old_UniTime=26, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),MED,MED: ELME × ENT302,25,"Old_UniTime=25, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),MED,MED: DHB202-1 × HMDE,24,"Old_UniTime=24, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: DMAT.201 × EPMAG1E,23,"Old_UniTime=23, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PT,PT: BIOM212 × BS355,21,"Old_UniTime=21, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PG505 × PM403,20,"Old_UniTime=20, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),MED,MED: CNS301-2 × REM202,16,"Old_UniTime=16, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PB503 × PO303,16,"Old_UniTime=16, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: MDEM1E × OSURG.401,14,"Old_UniTime=14, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PLE07 × PT909,13,"Old_UniTime=13, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: ANAT201 × BICHEM102,12,"Old_UniTime=12, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: FPROT502 × PERIO.501,12,"Old_UniTime=12, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: MDC201 × PGC303,12,"Old_UniTime=12, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PB402 × PG303,12,"Old_UniTime=12, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: APHARM301 × BIOL101,10,"Old_UniTime=10, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PLC502 × PMC706,9,"Old_UniTime=9, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: MD606 × PT505,9,"Old_UniTime=9, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),PHAR,PHAR: PA202 × PT101,9,"Old_UniTime=9, Manual=0 -> New_UniTime=0 (100% Eliminated)"
+Biggest Win (Eliminated/Reduced in New_UniTime),DENT,DENT: OMED402 × OSURG.501,8,"Old_UniTime=8, Manual=0 -> New_UniTime=0 (100% Eliminated)"
